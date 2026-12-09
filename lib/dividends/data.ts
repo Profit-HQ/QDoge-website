@@ -69,6 +69,14 @@
  * 240 (19,014) matches the tool's overview, which doesn't expose the contract's
  * earlier epochs. Earlier epochs are null.
  *
+ * Updated automatically since 2026-12-09: .github/workflows/update-dividends.yml runs
+ * scripts/update-dividends.mjs on Wednesdays (12:30 and 13:30 UTC, after the epoch rolls
+ * over at 12:00). It adds finished epochs from the dividends.qubic.tools public feed,
+ * measures the QTREAT token and QTREATSC on chain (the feed misses some epochs), checks
+ * contracts against the chain for payouts the feed lacks, refreshes prices, and commits
+ * this file. Hand edits are fine for corrections, but keep the layout: the script
+ * rewrites each project block from its epochs array.
+ *
  * Prices are now the 7-day volume-weighted average of each asset's QX trades
  * (quhub.app, refreshed 2026-11-27, previously 2026-11-18 and 2026-10-21; previous snapshot: qxboard.com "Last
  * Price", 2026-09-30). Assets with no trade that week use their last trade if

@@ -1,0 +1,72 @@
+name: Update dividends
+
+# An epoch ends Wednesday 12:00 UTC. The 12:30 run adds it as soon as the payout feed has it;
+# the 13:30 run is the last attempt and fails loudly (GitHub emails the repo owner) if it
+# still can't. Run it by hand from the Actions tab at any time: it only adds finished epochs.
+on:
+  schedule:
+    - cron: '30 12 * * 3'
+    - cron: '30 13 * * 3'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-dividends
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Check the updater against the current data file
+        run: node scripts/update-dividends.mjs --selftest
+
+      - name: Add finished epochs
+        id: update
+        env:
+          # Manual runs and the 13:30 run accept chain figures where the feed is missing a payout.
+          FINAL: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '30 13 * * 3' }}
+        run: node scripts/update-dividends.mjs
+
+      - name: Type check and build
+        if: steps.update.outputs.changed == 'true'
+        run: |
+          npx tsc --noEmit
+          npm run build
+
+      # Committed through the GitHub API so the commit is authored and verified by GitHub itself.
+      - name: Commit to main
+        if: steps.update.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LAST_EPOCH: ${{ steps.update.outputs.last_epoch }}
+        run: |
+          FILE=lib/dividends/data.ts
+          SHA=$(gh api "repos/${GITHUB_REPOSITORY}/contents/${FILE}?ref=main" --jq .sha)
+          base64 -w0 "$FILE" > "$RUNNER_TEMP/data.b64"
+          jq -n \
+            --arg message "Update dividends data through epoch ${LAST_EPOCH}"$'\n\n'"Automated weekly update (scripts/update-dividends.mjs)." \
+            --arg sha "$SHA" \
+            --rawfile content "$RUNNER_TEMP/data.b64" \
+            '{message: $message, sha: $sha, branch: "main", content: $content}' \
+            | gh api -X PUT "repos/${GITHUB_REPOSITORY}/contents/${FILE}" --input - --jq '.commit.html_url'
+
+      - name: Fail if some finished epochs could not be added
+        if: steps.update.outputs.incomplete == 'true'
+        run: |
+          echo "::error::Some finished epochs could not be added; see the summary above."
+          exit 1

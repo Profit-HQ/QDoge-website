@@ -7,6 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "dividends:sync": "python scripts/sync_profit.py",
+    "dividends:test": "python -m unittest discover -s scripts -p test_profit*.py",
     "icons:round": "node scripts/round-icon.mjs",
     "icons:ico": "node scripts/favicon-ico.mjs",
     "discord:price-ticker": "node --env-file=.env scripts/discord-price-ticker.mjs",

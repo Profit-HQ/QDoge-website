@@ -40,3 +40,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local dividend analysis
+__pycache__/
+/profit_hq_dividends.xlsx
+/QRAFFLE.xlsx
+/data/profit-hq/
+/epoch_233_recalculated/

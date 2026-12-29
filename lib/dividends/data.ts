@@ -1,6 +1,6 @@
 /**
  * Per-share dividend history (in qu) for Qubic tokens and smart contracts,
- * epochs 184-243 (243 is the last complete epoch as of 2026-12-16; 244 is
+ * epochs 184-244 (244 is the last complete epoch as of 2026-12-23; 245 is
  * still in progress). Base history (184-221) from the QTREAT dividends
  * comparison sheet. Epochs 222-232 verified per-asset from
  * dividends.qubic.tools's "Dividends" tab (v0.4.2, reads chain event logs
@@ -78,7 +78,7 @@
  * rewrites each project block from its epochs array.
  *
  * Prices are now the 7-day volume-weighted average of each asset's QX trades
- * (quhub.app, refreshed 2026-12-16; previous snapshot: qxboard.com "Last
+ * (quhub.app, refreshed 2026-12-23; previous snapshot: qxboard.com "Last
  * Price", 2026-09-30). Assets with no trade that week use their last trade if
  * it is under 60 days old, otherwise the previous price is kept (RL, QBOND).
  * Yields and payback periods move with price, so these drift out of date. Aggregates (total/avg/yields/payback) are
@@ -111,177 +111,177 @@ export type DividendProject = {
 };
 
 export const EPOCH_FROM = 184;
-export const EPOCH_TO = 243;
+export const EPOCH_TO = 244;
 
 export const DIVIDEND_PROJECTS: DividendProject[] = [
   {
     name: 'QTREAT',
     kind: 'token',
     scIndex: null,
-    weeklyYieldPct: 0.2864,
-    annualYieldPct: 14.89,
-    paybackWeeks: 349.2,
-    avgWeekly: 103704.18,
-    totalDividends: 4666688,
-    price: 36214814,
-    // epochs 184..243 -- epoch 226 unknown (see file header: the 67314 previously recorded there was actually epoch 227's payout)
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, 39961, 36029, 55400, 288032, 318896, 248096, 232384, 210612, 189123, 156286, 154599, 127903, 118250, 123493, 102582, 89501, 88599, 87597, 89761, 81669, 80190, 79419, 83782, 73448, 73727, 76858, 67710, 71054, null, 67314, 66925, 65470, 68681, 67559, 67551, 127116, 100120, 96108, 57597, 56640, 84064, 69807, 64454, 55872, 56326, 50123],
+    weeklyYieldPct: 0.2616,
+    annualYieldPct: 13.6,
+    paybackWeeks: 382.2,
+    avgWeekly: 102641.63,
+    totalDividends: 4721515,
+    price: 39232011,
+    // epochs 184..244 -- epoch 226 unknown (see file header: the 67314 previously recorded there was actually epoch 227's payout)
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, 39961, 36029, 55400, 288032, 318896, 248096, 232384, 210612, 189123, 156286, 154599, 127903, 118250, 123493, 102582, 89501, 88599, 87597, 89761, 81669, 80190, 79419, 83782, 73448, 73727, 76858, 67710, 71054, null, 67314, 66925, 65470, 68681, 67559, 67551, 127116, 100120, 96108, 57597, 56640, 84064, 69807, 64454, 55872, 56326, 50123, 54827],
   },
   {
     name: 'QTREATSC',
     kind: 'contract',
     scIndex: 30,
-    weeklyYieldPct: 0.0801,
-    annualYieldPct: 4.16,
-    paybackWeeks: 1249.1,
-    avgWeekly: 19214.55,
-    totalDividends: 211360,
+    weeklyYieldPct: 0.0792,
+    annualYieldPct: 4.12,
+    paybackWeeks: 1262.6,
+    avgWeekly: 19008.42,
+    totalDividends: 228101,
     price: 24000002,
-    // epochs 184..243 -- the QTREAT contract's own shares (not the QTREAT token); first payout epoch 233, read from the chain event log
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 19230, 30040, 17248, 16403, 16241, 24288, 20288, 19014, 16582, 16870, 15156],
+    // epochs 184..244 -- the QTREAT contract's own shares (not the QTREAT token); first payout epoch 233, read from the chain event log
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 19230, 30040, 17248, 16403, 16241, 24288, 20288, 19014, 16582, 16870, 15156, 16741],
   },
   {
     name: 'QIP',
     kind: 'contract',
     scIndex: 18,
-    weeklyYieldPct: 0.2534,
-    annualYieldPct: 13.18,
-    paybackWeeks: 394.6,
-    avgWeekly: 380163.91,
+    weeklyYieldPct: 0.2462,
+    annualYieldPct: 12.8,
+    paybackWeeks: 406.2,
+    avgWeekly: 369302.09,
     totalDividends: 12925573,
     price: 150000000,
-    // epochs 184..243
-    epochs: [null, null, null, null, null, null, null, null, null, null, 545018, 2208906, 32098, 167337, 2695350, 7094101, 26088, 100134, 1849, 53900, 423, 369, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    // epochs 184..244
+    epochs: [null, null, null, null, null, null, null, null, null, null, 545018, 2208906, 32098, 167337, 2695350, 7094101, 26088, 100134, 1849, 53900, 423, 369, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
   },
   {
     name: 'QMINE',
     kind: 'token',
     scIndex: null,
-    weeklyYieldPct: 0.0675,
-    annualYieldPct: 3.51,
-    paybackWeeks: 1481.3,
-    avgWeekly: 2.58,
-    totalDividends: 142.14,
-    price: 3828,
-    // epochs 184..243
-    epochs: [1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 5, 2, 5, 2, 3, 2, 1.03, 0.93, 0.96, 1.72, 3.21, 1.47, 1.31, 0.1, 1.59, 1.22, 0.25, 1.84, 1.72, 1.65, 1.54, 1.37, null, null, null, null, null, 5.6009824, 0, 7.54814346, 2.58189888, 1.53561095, 2.51478754, 12.64463528, 7.9078087, 2.52471716, 0, 0, 10.09140734, 4.28851302, 3.25944, 2.00542609, 4.55594302, 3.16698082],
+    weeklyYieldPct: 0.0813,
+    annualYieldPct: 4.23,
+    paybackWeeks: 1229.7,
+    avgWeekly: 2.65,
+    totalDividends: 148.41,
+    price: 3259,
+    // epochs 184..244
+    epochs: [1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 5, 2, 5, 2, 3, 2, 1.03, 0.93, 0.96, 1.72, 3.21, 1.47, 1.31, 0.1, 1.59, 1.22, 0.25, 1.84, 1.72, 1.65, 1.54, 1.37, null, null, null, null, null, 5.6009824, 0, 7.54814346, 2.58189888, 1.53561095, 2.51478754, 12.64463528, 7.9078087, 2.52471716, 0, 0, 10.09140734, 4.28851302, 3.25944, 2.00542609, 4.55594302, 3.16698082, 6.27642],
   },
   {
     name: 'RL',
     kind: 'contract',
     scIndex: 16,
-    weeklyYieldPct: 0.0544,
-    annualYieldPct: 2.83,
-    paybackWeeks: 1839.5,
-    avgWeekly: 36966.37,
+    weeklyYieldPct: 0.0532,
+    annualYieldPct: 2.77,
+    paybackWeeks: 1879.5,
+    avgWeekly: 36179.85,
     totalDividends: 1700453,
     price: 68000001,
-    // epochs 184..243
-    epochs: [19526, 10355, 31656, 163461, 616863, 261834, 143491, 77218, 72781, 7100, 94523, 46004, 24800, 47928, 27958, 81, 0, 3041, 10651, 5570, 5240, 1930, 16277, 9504, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 0, 0, 0, 0, 0, 0, 296, 0, 0, 0, 0, 0, 443, 296, 0, 295, 0, 296, 0, 592, 0, 443],
+    // epochs 184..244
+    epochs: [19526, 10355, 31656, 163461, 616863, 261834, 143491, 77218, 72781, 7100, 94523, 46004, 24800, 47928, 27958, 81, 0, 3041, 10651, 5570, 5240, 1930, 16277, 9504, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 0, 0, 0, 0, 0, 0, 296, 0, 0, 0, 0, 0, 443, 296, 0, 295, 0, 296, 0, 592, 0, 443, 0],
   },
   {
     name: 'QRWA',
     kind: 'contract',
     scIndex: 20,
-    weeklyYieldPct: 0.0523,
-    annualYieldPct: 2.72,
-    paybackWeeks: 1913.4,
-    avgWeekly: 352767.11,
-    totalDividends: 16580054,
-    price: 675000000,
-    // epochs 184..243
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, 263942, 254398, 232495, 617160, 849655, 277462, 282033, 230109, 321229, 209494, 146136, 143511, 130547, 134017, 240396, 215543, 193635, 220435, 171224, 309069, 440522, 326556, 254747, 226589, 200882, 184860, 217033, 172450, 0, 893654, 820792, 0, 601832, 378205, 224951, 369823, 1598780, 1165748, 369823, 0, 0, 1061380, 0, 477332, 295858, 388526, 467221],
+    weeklyYieldPct: 0.0561,
+    annualYieldPct: 2.92,
+    paybackWeeks: 1782.2,
+    avgWeekly: 364708.42,
+    totalDividends: 17506004,
+    price: 650000101,
+    // epochs 184..244
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, 263942, 254398, 232495, 617160, 849655, 277462, 282033, 230109, 321229, 209494, 146136, 143511, 130547, 134017, 240396, 215543, 193635, 220435, 171224, 309069, 440522, 326556, 254747, 226589, 200882, 184860, 217033, 172450, 0, 893654, 820792, 0, 601832, 378205, 224951, 369823, 1598780, 1165748, 369823, 0, 0, 1061380, 0, 477332, 295858, 388526, 467221, 925950],
   },
   {
     name: 'QX',
     kind: 'contract',
     scIndex: 1,
-    weeklyYieldPct: 0.0312,
-    annualYieldPct: 1.62,
-    paybackWeeks: 3202.7,
-    avgWeekly: 1967067.05,
-    totalDividends: 118024023,
-    price: 6300000001,
-    // epochs 184..243 -- 225/227 corrected using the more accurate chain-log read, see file header
-    epochs: [353352, 5213601, 2122733, 846164, 645950, 882189, 2248160, 722157, 3607086, 480634, 3887334, 2108958, 681487, 12098906, 10715776, 8506098, 6829267, 9715154, 6379210, 944134, 2194350, 4688782, 3147873, 612702, 727820, 582077, 431974, 336943, 426051, 243880, 378977, 359969, 182740, 1812708, 1432197, 819827, 376294, 583775, 227400, 230360, 399257, 81507, 523290, 1757500, 250988, 526186, 290716, 406323, 519130, 1856754, 233400, 158450, 137431, 220174, 3591380, 2000416, 3284539, 2664745, 131099, 205689],
+    weeklyYieldPct: 0.0281,
+    annualYieldPct: 1.46,
+    paybackWeeks: 3553.6,
+    avgWeekly: 1969852.44,
+    totalDividends: 120160999,
+    price: 7000000001,
+    // epochs 184..244 -- 225/227 corrected using the more accurate chain-log read, see file header
+    epochs: [353352, 5213601, 2122733, 846164, 645950, 882189, 2248160, 722157, 3607086, 480634, 3887334, 2108958, 681487, 12098906, 10715776, 8506098, 6829267, 9715154, 6379210, 944134, 2194350, 4688782, 3147873, 612702, 727820, 582077, 431974, 336943, 426051, 243880, 378977, 359969, 182740, 1812708, 1432197, 819827, 376294, 583775, 227400, 230360, 399257, 81507, 523290, 1757500, 250988, 526186, 290716, 406323, 519130, 1856754, 233400, 158450, 137431, 220174, 3591380, 2000416, 3284539, 2664745, 131099, 205689, 2136976],
   },
   {
     name: 'QCAP',
     kind: 'token',
     scIndex: null,
-    weeklyYieldPct: 0.0219,
-    annualYieldPct: 1.14,
-    paybackWeeks: 4572.1,
-    avgWeekly: 56.28,
-    totalDividends: 3377,
-    price: 257333,
-    // epochs 184..243
-    epochs: [49, 8, 3, 5, 148, 55, 48, 16, 28, 5, 124, 90, 31, 128, 323, 525, 14, 311, 92, 37, 35, 73, 63, 32, 16, 24, 36, 19, 8, 5, 29, 14, 20, 45, 34, 21, 24, 16, 15, 20, 34, 32, 43, 121, 15, 9, 40, 14, 23, 77, 52, 19, 4, 3, 124, 30, 72, 41, 16, 19],
+    weeklyYieldPct: 0.0214,
+    annualYieldPct: 1.11,
+    paybackWeeks: 4669.4,
+    avgWeekly: 56.31,
+    totalDividends: 3435,
+    price: 262940,
+    // epochs 184..244
+    epochs: [49, 8, 3, 5, 148, 55, 48, 16, 28, 5, 124, 90, 31, 128, 323, 525, 14, 311, 92, 37, 35, 73, 63, 32, 16, 24, 36, 19, 8, 5, 29, 14, 20, 45, 34, 21, 24, 16, 15, 20, 34, 32, 43, 121, 15, 9, 40, 14, 23, 77, 52, 19, 4, 3, 124, 30, 72, 41, 16, 19, 58],
   },
   {
     name: 'NOST',
     kind: 'contract',
     scIndex: 14,
-    weeklyYieldPct: 0.0019,
-    annualYieldPct: 0.1,
-    paybackWeeks: 52578.5,
-    avgWeekly: 3613.64,
+    weeklyYieldPct: 0.0017,
+    annualYieldPct: 0.09,
+    paybackWeeks: 57322.4,
+    avgWeekly: 3489.03,
     totalDividends: 101182,
-    price: 190000000,
-    // epochs 184..243
-    epochs: [5325, null, null, 1331, null, null, null, null, null, 42603, 7988, null, null, null, 1332, null, 42603, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    price: 200000000,
+    // epochs 184..244
+    epochs: [5325, null, null, 1331, null, null, null, null, null, 42603, 7988, null, null, null, 1332, null, 42603, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
   },
   {
     name: 'VOTTUN',
     kind: 'contract',
     scIndex: 25,
-    weeklyYieldPct: 0.0169,
-    annualYieldPct: 0.88,
-    paybackWeeks: 5916.1,
-    avgWeekly: 143675.03,
+    weeklyYieldPct: 0.0261,
+    annualYieldPct: 1.36,
+    paybackWeeks: 3836.2,
+    avgWeekly: 139894.11,
     totalDividends: 5315976,
-    price: 850000000,
-    // epochs 184..243
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 332, 147618, 200236, 210980, 157664, 77554, 26662, 77045, 99285, 159990, 429484, 15641, 31009, 66240, 39736, 78460, 254475, 712415, 40554, 49578, 2441018, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    price: 536666669,
+    // epochs 184..244
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 332, 147618, 200236, 210980, 157664, 77554, 26662, 77045, 99285, 159990, 429484, 15641, 31009, 66240, 39736, 78460, 254475, 712415, 40554, 49578, 2441018, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
   },
   {
     name: 'QSWAP',
     kind: 'contract',
     scIndex: 13,
-    weeklyYieldPct: 0.0129,
-    annualYieldPct: 0.67,
-    paybackWeeks: 7736.5,
-    avgWeekly: 122795.05,
-    totalDividends: 7367703,
-    price: 950000001,
-    // epochs 184..243 -- 225 corrected using the more accurate chain-log read, see file header
-    epochs: [9829, 330231, 26405, 39146, 27016, 25393, 327367, 344659, 39095, 29006, 38327, 14741, 22956, 64749, 899266, 9769, 306435, 355547, 337457, 321340, 43044, 319003, 24886, 34597, 19946, 23493, 605917, 16260, 25448, 12816, 16561, 25669, 35011, 42333, 44260, 31029, 45760, 38899, 29162, 29364, 26563, 308813, 21956, 35586, 322976, 56920, 43885, 39569, 32999, 35315, 17980, 20605, 13652, 24432, 610747, 25961, 623595, 29488, 27432, 17037],
+    weeklyYieldPct: 0.0135,
+    annualYieldPct: 0.7,
+    paybackWeeks: 7391.5,
+    avgWeekly: 121760.84,
+    totalDividends: 7427411,
+    price: 900000001,
+    // epochs 184..244 -- 225 corrected using the more accurate chain-log read, see file header
+    epochs: [9829, 330231, 26405, 39146, 27016, 25393, 327367, 344659, 39095, 29006, 38327, 14741, 22956, 64749, 899266, 9769, 306435, 355547, 337457, 321340, 43044, 319003, 24886, 34597, 19946, 23493, 605917, 16260, 25448, 12816, 16561, 25669, 35011, 42333, 44260, 31029, 45760, 38899, 29162, 29364, 26563, 308813, 21956, 35586, 322976, 56920, 43885, 39569, 32999, 35315, 17980, 20605, 13652, 24432, 610747, 25961, 623595, 29488, 27432, 17037, 59708],
   },
   {
     name: 'QRAFFLE',
     kind: 'contract',
     scIndex: 19,
-    weeklyYieldPct: 0.0151,
-    annualYieldPct: 0.79,
-    paybackWeeks: 6621.9,
-    avgWeekly: 4515.43,
-    totalDividends: 230287,
+    weeklyYieldPct: 0.0148,
+    annualYieldPct: 0.77,
+    paybackWeeks: 6737.9,
+    avgWeekly: 4437.69,
+    totalDividends: 230760,
     price: 29900900,
-    // epochs 184..243 -- 223/225 corrected by a few qu using the chain-log read, see file header
-    epochs: [null, null, null, null, null, null, null, null, 7988, 4205, 2196, 1420, null, 2130, 2218, 1331, 887, 1020, 221, 1331, 221, 4437, 44, 443, 1331, 1420, 2958, 2366, 4260, 4615, 946, 4733, 4970, 2366, 473, 591, 710, 591, 828, 5239, 946, 831, 710, 591, 1065, 1307, 710, 591, 710, 591, 710, 591, 602, 591, 74559, 473, 473, 74801, 473, 473],
+    // epochs 184..244 -- 223/225 corrected by a few qu using the chain-log read, see file header
+    epochs: [null, null, null, null, null, null, null, null, 7988, 4205, 2196, 1420, null, 2130, 2218, 1331, 887, 1020, 221, 1331, 221, 4437, 44, 443, 1331, 1420, 2958, 2366, 4260, 4615, 946, 4733, 4970, 2366, 473, 591, 710, 591, 828, 5239, 946, 831, 710, 591, 1065, 1307, 710, 591, 710, 591, 710, 591, 602, 591, 74559, 473, 473, 74801, 473, 473, 473],
   },
   {
     name: 'QBAY',
     kind: 'contract',
     scIndex: 12,
-    weeklyYieldPct: 0.0094,
-    annualYieldPct: 0.49,
-    paybackWeeks: 10593.1,
-    avgWeekly: 23600.18,
-    totalDividends: 1345210,
+    weeklyYieldPct: 0.0095,
+    annualYieldPct: 0.5,
+    paybackWeeks: 10473.5,
+    avgWeekly: 23869.66,
+    totalDividends: 1384440,
     price: 250000000,
-    // epochs 184..243
-    epochs: [162630, 53461, 4881, 47736, 171183, 24717, 66234, 118, 27943, 13357, 1005, null, null, 11449, 2500, 1967, 1183, 39511, 10806, 12507, 8579, 1997, 4881, 7011, 17869, 118, 19881, 4637, 18713, 18047, 0, 369, 43890, 939, 27943, 562, null, 7396, 1612, 0, 11183, 6270, 0, 221, 0, 5103, 15828, 0, 86028, 30014, 255103, 17085, 0, 4940, 369, 7603, 7115, 27189, 13868, 19659],
+    // epochs 184..244
+    epochs: [162630, 53461, 4881, 47736, 171183, 24717, 66234, 118, 27943, 13357, 1005, null, null, 11449, 2500, 1967, 1183, 39511, 10806, 12507, 8579, 1997, 4881, 7011, 17869, 118, 19881, 4637, 18713, 18047, 0, 369, 43890, 939, 27943, 562, null, 7396, 1612, 0, 11183, 6270, 0, 221, 0, 5103, 15828, 0, 86028, 30014, 255103, 17085, 0, 4940, 369, 7603, 7115, 27189, 13868, 19659, 39230],
   },
   {
     name: 'QVAULT',
@@ -289,25 +289,25 @@ export const DIVIDEND_PROJECTS: DividendProject[] = [
     scIndex: 10,
     weeklyYieldPct: 0.0027,
     annualYieldPct: 0.14,
-    paybackWeeks: 36577.9,
-    avgWeekly: 16403.37,
-    totalDividends: 984202,
+    paybackWeeks: 36833.6,
+    avgWeekly: 16289.49,
+    totalDividends: 993659,
     price: 600000000,
-    // epochs 184..243
-    epochs: [10981, 1941, 791, 1200, 33742, 12582, 15032, 2218, 6915, 1360, 15554, 12420, 12420, 17663, 44544, 75409, 14266, 44679, 13223, 5493, 5255, 84839, 24457, 19786, 17264, 18496, 5662, 2926, 1348, 862, 4520, 2231, 47587, 80878, 5378, 3382, 3778, 17367, 2393, 3183, 5450, 5045, 21567, 19013, 17168, 1483, 6288, 14793, 18401, 12289, 44379, 17963, 663, 14793, 20127, 34479, 26401, 6646, 0, 3229],
+    // epochs 184..244
+    epochs: [10981, 1941, 791, 1200, 33742, 12582, 15032, 2218, 6915, 1360, 15554, 12420, 12420, 17663, 44544, 75409, 14266, 44679, 13223, 5493, 5255, 84839, 24457, 19786, 17264, 18496, 5662, 2926, 1348, 862, 4520, 2231, 47587, 80878, 5378, 3382, 3778, 17367, 2393, 3183, 5450, 5045, 21567, 19013, 17168, 1483, 6288, 14793, 18401, 12289, 44379, 17963, 663, 14793, 20127, 34479, 26401, 6646, 0, 3229, 9457],
   },
   {
     name: 'MSVAULT',
     kind: 'contract',
     scIndex: 11,
     weeklyYieldPct: 0.0028,
-    annualYieldPct: 0.15,
-    paybackWeeks: 35852,
-    avgWeekly: 6973.12,
-    totalDividends: 404441,
+    annualYieldPct: 0.14,
+    paybackWeeks: 36009.2,
+    avgWeekly: 6942.68,
+    totalDividends: 409618,
     price: 250000000,
-    // epochs 184..243
-    epochs: [50000, 3255, 31952, 2223, 2662, 2219, null, null, 2663, 2219, 1775, 1480, 1479, 1775, 18195, 2219, 28255, 5029, 4290, 3994, 3254, 23373, 5030, 5029, 5622, 4289, 4438, 5917, 3846, 3255, 3698, 3402, 3255, 3550, 3550, 3551, 3550, 3254, 3551, 3106, 3846, 3403, 3254, 3551, 3254, 3846, 3255, 2958, 2959, 3698, 11686, 3994, 12278, 5030, 13757, 5326, 20562, 5178, 23076, 5326],
+    // epochs 184..244
+    epochs: [50000, 3255, 31952, 2223, 2662, 2219, null, null, 2663, 2219, 1775, 1480, 1479, 1775, 18195, 2219, 28255, 5029, 4290, 3994, 3254, 23373, 5030, 5029, 5622, 4289, 4438, 5917, 3846, 3255, 3698, 3402, 3255, 3550, 3550, 3551, 3550, 3254, 3551, 3106, 3846, 3403, 3254, 3551, 3254, 3846, 3255, 2958, 2959, 3698, 11686, 3994, 12278, 5030, 13757, 5326, 20562, 5178, 23076, 5326, 5177],
   },
   {
     name: 'QTRY',
@@ -315,12 +315,12 @@ export const DIVIDEND_PROJECTS: DividendProject[] = [
     scIndex: 2,
     weeklyYieldPct: 0.0003,
     annualYieldPct: 0.02,
-    paybackWeeks: 316629.4,
-    avgWeekly: 1555.32,
+    paybackWeeks: 329294.6,
+    avgWeekly: 1495.5,
     totalDividends: 38883,
     price: 492460000,
-    // epochs 184..243
-    epochs: [3698, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 9838, 25347, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    // epochs 184..244
+    epochs: [3698, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 9838, 25347, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
   },
   {
     name: 'RANDOM',
@@ -332,8 +332,8 @@ export const DIVIDEND_PROJECTS: DividendProject[] = [
     avgWeekly: 0,
     totalDividends: 0,
     price: 4000000000,
-    // epochs 184..243
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
+    // epochs 184..244
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
   },
   {
     name: 'QUTIL',
@@ -345,8 +345,8 @@ export const DIVIDEND_PROJECTS: DividendProject[] = [
     avgWeekly: 0,
     totalDividends: 0,
     price: 59624971,
-    // epochs 184..243
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
+    // epochs 184..244
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
   },
   {
     name: 'MLM',
@@ -358,8 +358,8 @@ export const DIVIDEND_PROJECTS: DividendProject[] = [
     avgWeekly: 0,
     totalDividends: 0,
     price: 1900000000,
-    // epochs 184..243
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
+    // epochs 184..244
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
   },
   {
     name: 'QEARN',
@@ -371,8 +371,8 @@ export const DIVIDEND_PROJECTS: DividendProject[] = [
     avgWeekly: 0,
     totalDividends: 0,
     price: 2200002,
-    // epochs 184..243
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
+    // epochs 184..244
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
   },
   {
     name: 'QDRAW',
@@ -384,8 +384,8 @@ export const DIVIDEND_PROJECTS: DividendProject[] = [
     avgWeekly: 0,
     totalDividends: 0,
     price: 3000008,
-    // epochs 184..243
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
+    // epochs 184..244
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
   },
   {
     name: 'QBOND',
@@ -397,8 +397,8 @@ export const DIVIDEND_PROJECTS: DividendProject[] = [
     avgWeekly: 0,
     totalDividends: 0,
     price: 50000000,
-    // epochs 184..243
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
+    // epochs 184..244
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
   },
   {
     name: 'QRP',
@@ -409,22 +409,22 @@ export const DIVIDEND_PROJECTS: DividendProject[] = [
     paybackWeeks: null,
     avgWeekly: 0,
     totalDividends: 0,
-    price: 1888803,
-    // epochs 184..243
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
+    price: 2000006,
+    // epochs 184..244
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
   },
   {
     name: 'QTF',
     kind: 'contract',
     scIndex: 22,
-    weeklyYieldPct: 0.0028,
-    annualYieldPct: 0.15,
-    paybackWeeks: 35752.7,
-    avgWeekly: 195.79,
+    weeklyYieldPct: 0.0027,
+    annualYieldPct: 0.14,
+    paybackWeeks: 37634.4,
+    avgWeekly: 186,
     totalDividends: 3720,
     price: 6999999,
-    // epochs 184..243 -- previously wrongly marked a permanent zero-payer, see file header
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 137, 0, 1516, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 551, 965, 551, 0, 0, 0],
+    // epochs 184..244 -- previously wrongly marked a permanent zero-payer, see file header
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 137, 0, 1516, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 551, 965, 551, 0, 0, 0, 0],
   },
   {
     name: 'QDUEL',
@@ -436,8 +436,8 @@ export const DIVIDEND_PROJECTS: DividendProject[] = [
     avgWeekly: 0,
     totalDividends: 0,
     price: 3100001,
-    // epochs 184..243
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
+    // epochs 184..244
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
   },
   {
     name: 'PULSE',
@@ -449,8 +449,8 @@ export const DIVIDEND_PROJECTS: DividendProject[] = [
     avgWeekly: 0,
     totalDividends: 0,
     price: 30000000,
-    // epochs 184..243
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
+    // epochs 184..244
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
   },
   {
     name: 'QUSINO',
@@ -462,73 +462,73 @@ export const DIVIDEND_PROJECTS: DividendProject[] = [
     avgWeekly: 0,
     totalDividends: 0,
     price: 85000000,
-    // epochs 184..243
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
+    // epochs 184..244
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
   },
   {
     name: 'ESCROW',
     kind: 'contract',
     scIndex: 27,
-    weeklyYieldPct: 0.0012,
+    weeklyYieldPct: 0.0011,
     annualYieldPct: 0.06,
-    paybackWeeks: 84612.3,
-    avgWeekly: 1300.05,
+    paybackWeeks: 88641.4,
+    avgWeekly: 1240.95,
     totalDividends: 27301,
     price: 110000000,
-    // epochs 184..243 -- previously wrongly marked a permanent zero-payer, see file header
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 344, null, null, null, null, null, null, null, null, null, 2408, 2407, 688, 3027, 0, 1994, 1968, 1719, 0, 1720, 0, 344, 688, 1031, 344, 7932, 0, 344, 343, 0],
+    // epochs 184..244 -- previously wrongly marked a permanent zero-payer, see file header
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 344, null, null, null, null, null, null, null, null, null, 2408, 2407, 688, 3027, 0, 1994, 1968, 1719, 0, 1720, 0, 344, 688, 1031, 344, 7932, 0, 344, 343, 0, 0],
   },
   {
     name: 'GGWP',
     kind: 'contract',
     scIndex: 28,
-    weeklyYieldPct: 0.0341,
-    annualYieldPct: 1.77,
-    paybackWeeks: 2931.2,
-    avgWeekly: 18934.76,
+    weeklyYieldPct: 0.0328,
+    annualYieldPct: 1.71,
+    paybackWeeks: 3048.4,
+    avgWeekly: 18206.5,
     totalDividends: 473369,
     price: 55501126,
-    // epochs 184..243 -- previously wrongly marked a permanent zero-payer, see file header
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 73964, 44378, 0, 88757, 44378, 0, 88757, 44378, 0, 0, 88757, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    // epochs 184..244 -- previously wrongly marked a permanent zero-payer, see file header
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 73964, 44378, 0, 88757, 44378, 0, 88757, 44378, 0, 0, 88757, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
   },
   {
     name: 'QPAY',
     kind: 'token',
     scIndex: null,
-    weeklyYieldPct: 0.0034,
-    annualYieldPct: 0.18,
-    paybackWeeks: 29159.8,
+    weeklyYieldPct: 0.0033,
+    annualYieldPct: 0.17,
+    paybackWeeks: 30202.4,
     avgWeekly: 0.04,
-    totalDividends: 0.46,
-    price: 1033,
-    // epochs 184..243 -- new project, only tracked since epoch 231
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 0.060276, 0.021655, 0.078512, 0.029226, 0.01667585, 0.04397877, 0, 0.04360091, 0.02855743, 0.03164043, 0.04618046, 0.03122203, 0.02900583],
+    totalDividends: 0.54,
+    price: 1156,
+    // epochs 184..244 -- new project, only tracked since epoch 231
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 0.060276, 0.021655, 0.078512, 0.029226, 0.01667585, 0.04397877, 0, 0.04360091, 0.02855743, 0.03164043, 0.04618046, 0.03122203, 0.02900583, 0.07532072],
   },
   {
     name: 'QPAYHUB',
     kind: 'contract',
     scIndex: 29,
-    weeklyYieldPct: 0.0023,
-    annualYieldPct: 0.12,
-    paybackWeeks: 44327.5,
-    avgWeekly: 2819.92,
-    totalDividends: 36659,
-    price: 125000001,
-    // epochs 184..243 -- new project, only tracked since epoch 231 (contract index confirmed via /v1/assets/ownerships: 676 shares, matching dividends.qubic.tools's unlabeled "contract #29")
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 4618, 1688, 6251, 2346, 1339, 3531, 0, 3500, 2293, 2540, 3708, 2512, 2333],
+    weeklyYieldPct: 0.0025,
+    annualYieldPct: 0.13,
+    paybackWeeks: 40611.4,
+    avgWeekly: 3051.36,
+    totalDividends: 42719,
+    price: 123920000,
+    // epochs 184..244 -- new project, only tracked since epoch 231 (contract index confirmed via /v1/assets/ownerships: 676 shares, matching dividends.qubic.tools's unlabeled "contract #29")
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 4618, 1688, 6251, 2346, 1339, 3531, 0, 3500, 2293, 2540, 3708, 2512, 2333, 6060],
   },
   {
     name: 'QPUMP',
     kind: 'contract',
     scIndex: 31,
-    weeklyYieldPct: 0.1988,
-    annualYieldPct: 10.34,
-    paybackWeeks: 502.9,
-    avgWeekly: 123274,
+    weeklyYieldPct: 0.1511,
+    annualYieldPct: 7.86,
+    paybackWeeks: 661.7,
+    avgWeekly: 105663.43,
     totalDividends: 739644,
-    price: 62000000,
-    // epochs 184..243 -- new project, only tracked since epoch 238 (contract index 31 read from the sender of its payout, FBAAA...PAKO = 5 + 1*26)
-    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 591715, 118344, 29585, 0, 0, 0],
+    price: 69922500,
+    // epochs 184..244 -- new project, only tracked since epoch 238 (contract index 31 read from the sender of its payout, FBAAA...PAKO = 5 + 1*26)
+    epochs: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 591715, 118344, 29585, 0, 0, 0, 0],
   },
 ];
 
@@ -578,4 +578,5 @@ export const QTREAT_SUPPLY_BY_EPOCH: Record<number, number> = {
   240: 3699,
   242: 3792,
   243: 3839,
+  244: 3863,
 };

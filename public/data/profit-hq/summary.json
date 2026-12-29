@@ -34,25 +34,27 @@
   ],
   "excluded": [],
   "totals": {
-    "BITE": "242981",
-    "BORZ": "35465",
+    "BITE": "250629",
+    "BORZ": "37789",
     "CFB": "879864",
     "CODED": "2887858",
     "GARTH": "1442184",
+    "HOLI": "2324",
     "QCAP": "41",
-    "QDOGE": "349345622",
+    "QDOGE": "357433578",
     "QFOF": "355876",
-    "QHEART": "6918509",
+    "QHEART": "6996421",
     "QMINE": "1402",
-    "QPX": "25277",
-    "QUBIC": "11177487239",
-    "QXMR": "4615486208",
+    "QPX": "29925",
+    "QTREAT": "15",
+    "QUBIC": "11451649915",
+    "QXMR": "4615537960",
     "SATOSHI": "340325",
     "SPIG": "14737",
     "STATSY": "693226"
   },
-  "recipients": 955,
-  "payouts": 60897,
+  "recipients": 963,
+  "payouts": 63212,
   "streams": [
     {
       "id": "qtreat",
@@ -60,12 +62,12 @@
       "holdingAsset": "QTREAT",
       "payoutAsset": "QUBIC",
       "from": 198,
-      "to": 243,
+      "to": 244,
       "totals": {
-        "QUBIC": "8832574246"
+        "QUBIC": "9023373805"
       },
-      "recipients": 388,
-      "payouts": 8728,
+      "recipients": 389,
+      "payouts": 8944,
       "epochs": [
         {
           "epoch": 198,
@@ -480,6 +482,15 @@
           "recipients": 226,
           "payouts": 226,
           "rate": null
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QUBIC": "190799559"
+          },
+          "recipients": 216,
+          "payouts": 216,
+          "rate": null
         }
       ]
     },
@@ -489,12 +500,12 @@
       "holdingAsset": "NFT",
       "payoutAsset": "QUBIC",
       "from": 201,
-      "to": 243,
+      "to": 244,
       "totals": {
-        "QUBIC": "907661518"
+        "QUBIC": "918626939"
       },
       "recipients": 118,
-      "payouts": 3431,
+      "payouts": 3513,
       "epochs": [
         {
           "epoch": 201,
@@ -882,6 +893,15 @@
           "recipients": 82,
           "payouts": 82,
           "rate": null
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QUBIC": "10965421"
+          },
+          "recipients": 82,
+          "payouts": 82,
+          "rate": null
         }
       ]
     },
@@ -934,12 +954,12 @@
       "holdingAsset": "QPAY",
       "payoutAsset": "QUBIC",
       "from": 231,
-      "to": 243,
+      "to": 244,
       "totals": {
-        "QUBIC": "221242075"
+        "QUBIC": "257703276"
       },
-      "recipients": 404,
-      "payouts": 3543,
+      "recipients": 412,
+      "payouts": 3825,
       "epochs": [
         {
           "epoch": 231,
@@ -1057,6 +1077,15 @@
           "recipients": 282,
           "payouts": 282,
           "rate": null
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QUBIC": "36461201"
+          },
+          "recipients": 282,
+          "payouts": 282,
+          "rate": null
         }
       ]
     },
@@ -1066,12 +1095,12 @@
       "holdingAsset": "QPAYHUB shares",
       "payoutAsset": "QUBIC",
       "from": 231,
-      "to": 243,
+      "to": 244,
       "totals": {
-        "QUBIC": "24854492"
+        "QUBIC": "28951052"
       },
       "recipients": 138,
-      "payouts": 1151,
+      "payouts": 1242,
       "epochs": [
         {
           "epoch": 231,
@@ -1189,6 +1218,15 @@
           "recipients": 91,
           "payouts": 91,
           "rate": null
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QUBIC": "4096560"
+          },
+          "recipients": 91,
+          "payouts": 91,
+          "rate": null
         }
       ]
     },
@@ -1198,12 +1236,12 @@
       "holdingAsset": "QTREAT SC shares",
       "payoutAsset": "QUBIC",
       "from": 233,
-      "to": 243,
+      "to": 244,
       "totals": {
-        "QUBIC": "142879360"
+        "QUBIC": "154196276"
       },
       "recipients": 87,
-      "payouts": 633,
+      "payouts": 694,
       "epochs": [
         {
           "epoch": 233,
@@ -1303,6 +1341,15 @@
           "recipients": 61,
           "payouts": 61,
           "rate": null
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QUBIC": "11316916"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": null
         }
       ]
     },
@@ -1312,12 +1359,12 @@
       "holdingAsset": "staked QDOGE",
       "payoutAsset": "QUBIC",
       "from": 233,
-      "to": 243,
+      "to": 244,
       "totals": {
-        "QUBIC": "219999057"
+        "QUBIC": "239999040"
       },
-      "recipients": 45,
-      "payouts": 416,
+      "recipients": 46,
+      "payouts": 456,
       "epochs": [
         {
           "epoch": 233,
@@ -1417,6 +1464,39 @@
           "recipients": 39,
           "payouts": 39,
           "rate": null
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QUBIC": "19999983"
+          },
+          "recipients": 40,
+          "payouts": 40,
+          "rate": null
+        }
+      ]
+    },
+    {
+      "id": "qdoge-staking-qtreat",
+      "name": "QDOGE staking \u00b7 QTREAT bonus",
+      "holdingAsset": "staked QDOGE",
+      "payoutAsset": "QTREAT",
+      "from": 244,
+      "to": 244,
+      "totals": {
+        "QTREAT": "15"
+      },
+      "recipients": 15,
+      "payouts": 15,
+      "epochs": [
+        {
+          "epoch": 244,
+          "totals": {
+            "QTREAT": "15"
+          },
+          "recipients": 15,
+          "payouts": 15,
+          "rate": null
         }
       ]
     },
@@ -1427,12 +1507,12 @@
       "payoutAsset": "QDOGE",
       "supply": 200,
       "from": 201,
-      "to": 243,
+      "to": 244,
       "totals": {
-        "QDOGE": "347685632"
+        "QDOGE": "355762400"
       },
       "recipients": 117,
-      "payouts": 8574,
+      "payouts": 8774,
       "epochs": [
         {
           "epoch": 201,
@@ -1820,6 +1900,15 @@
           "recipients": 82,
           "payouts": 200,
           "rate": null
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 82,
+          "payouts": 200,
+          "rate": null
         }
       ]
     },
@@ -1830,12 +1919,12 @@
       "payoutAsset": "QUBIC",
       "supply": 676,
       "from": 192,
-      "to": 243,
+      "to": 244,
       "totals": {
-        "QUBIC": "261241340"
+        "QUBIC": "261564468"
       },
       "recipients": 139,
-      "payouts": 3200,
+      "payouts": 3258,
       "epochs": [
         {
           "epoch": 192,
@@ -2304,6 +2393,15 @@
           "recipients": 59,
           "payouts": 59,
           "rate": "473"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QUBIC": "323128"
+          },
+          "recipients": 58,
+          "payouts": 58,
+          "rate": "473"
         }
       ]
     },
@@ -2314,12 +2412,12 @@
       "payoutAsset": "QPX",
       "supply": 676,
       "from": 240,
-      "to": 243,
+      "to": 244,
       "totals": {
-        "QPX": "15548"
+        "QPX": "18252"
       },
       "recipients": 63,
-      "payouts": 239,
+      "payouts": 297,
       "epochs": [
         {
           "epoch": 240,
@@ -2356,6 +2454,15 @@
           "recipients": 59,
           "payouts": 59,
           "rate": "7"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QPX": "2704"
+          },
+          "recipients": 58,
+          "payouts": 58,
+          "rate": "4"
         }
       ]
     },
@@ -2366,12 +2473,12 @@
       "payoutAsset": "BITE",
       "supply": 676,
       "from": 212,
-      "to": 243,
+      "to": 244,
       "totals": {
-        "BITE": "146692"
+        "BITE": "151424"
       },
       "recipients": 86,
-      "payouts": 1400,
+      "payouts": 1458,
       "epochs": [
         {
           "epoch": 212,
@@ -2579,6 +2686,15 @@
           "recipients": 59,
           "payouts": 59,
           "rate": "9"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "BITE": "4732"
+          },
+          "recipients": 58,
+          "payouts": 58,
+          "rate": "7"
         }
       ]
     },
@@ -2589,12 +2705,12 @@
       "payoutAsset": "QDOGE",
       "supply": 676,
       "from": 198,
-      "to": 243,
+      "to": 244,
       "totals": {
-        "QDOGE": "978848"
+        "QDOGE": "985608"
       },
       "recipients": 108,
-      "payouts": 2566,
+      "payouts": 2624,
       "epochs": [
         {
           "epoch": 198,
@@ -2973,6 +3089,15 @@
           "recipients": 59,
           "payouts": 59,
           "rate": "14"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QDOGE": "6760"
+          },
+          "recipients": 58,
+          "payouts": 58,
+          "rate": "10"
         }
       ]
     },
@@ -2983,12 +3108,12 @@
       "payoutAsset": "QHEART",
       "supply": 676,
       "from": 196,
-      "to": 243,
+      "to": 244,
       "totals": {
-        "QHEART": "2965663"
+        "QHEART": "3013659"
       },
       "recipients": 115,
-      "payouts": 1981,
+      "payouts": 2039,
       "epochs": [
         {
           "epoch": 196,
@@ -3277,6 +3402,15 @@
           "recipients": 59,
           "payouts": 59,
           "rate": "71"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QHEART": "47996"
+          },
+          "recipients": 58,
+          "payouts": 58,
+          "rate": "71"
         }
       ]
     },
@@ -3287,12 +3421,12 @@
       "payoutAsset": "QXMR",
       "supply": 676,
       "from": 192,
-      "to": 243,
+      "to": 244,
       "totals": {
-        "QXMR": "4608392977"
+        "QXMR": "4608424749"
       },
       "recipients": 146,
-      "payouts": 2352,
+      "payouts": 2410,
       "epochs": [
         {
           "epoch": 0,
@@ -3635,6 +3769,15 @@
           "recipients": 59,
           "payouts": 59,
           "rate": "23"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QXMR": "31772"
+          },
+          "recipients": 58,
+          "payouts": 58,
+          "rate": "47"
         }
       ]
     },
@@ -3645,12 +3788,12 @@
       "payoutAsset": "BORZ",
       "supply": 676,
       "from": 240,
-      "to": 242,
+      "to": 244,
       "totals": {
-        "BORZ": "21632"
+        "BORZ": "22984"
       },
-      "recipients": 61,
-      "payouts": 180,
+      "recipients": 62,
+      "payouts": 238,
       "epochs": [
         {
           "epoch": 240,
@@ -3678,6 +3821,15 @@
           "recipients": 60,
           "payouts": 60,
           "rate": "23"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "BORZ": "1352"
+          },
+          "recipients": 58,
+          "payouts": 58,
+          "rate": "2"
         }
       ]
     },
@@ -3687,12 +3839,12 @@
       "holdingAsset": "DAO participation",
       "payoutAsset": "QUBIC",
       "from": 192,
-      "to": 243,
+      "to": 244,
       "totals": {
-        "QUBIC": "67035807"
+        "QUBIC": "67235715"
       },
       "recipients": 121,
-      "payouts": 4926,
+      "payouts": 5034,
       "epochs": [
         {
           "epoch": 192,
@@ -4161,6 +4313,15 @@
           "recipients": 108,
           "payouts": 108,
           "rate": "1851"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QUBIC": "199908"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "1851"
         }
       ]
     },
@@ -4170,12 +4331,12 @@
       "holdingAsset": "DAO participation",
       "payoutAsset": "QPX",
       "from": 240,
-      "to": 243,
+      "to": 244,
       "totals": {
-        "QPX": "9729"
+        "QPX": "11673"
       },
       "recipients": 109,
-      "payouts": 433,
+      "payouts": 541,
       "epochs": [
         {
           "epoch": 240,
@@ -4212,6 +4373,15 @@
           "recipients": 108,
           "payouts": 108,
           "rate": "27"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QPX": "1944"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "18"
         }
       ]
     },
@@ -4221,12 +4391,12 @@
       "holdingAsset": "DAO participation",
       "payoutAsset": "BITE",
       "from": 212,
-      "to": 243,
+      "to": 244,
       "totals": {
-        "BITE": "96289"
+        "BITE": "99205"
       },
       "recipients": 115,
-      "payouts": 2506,
+      "payouts": 2614,
       "epochs": [
         {
           "epoch": 212,
@@ -4434,6 +4604,15 @@
           "recipients": 108,
           "payouts": 108,
           "rate": "37"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "BITE": "2916"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "27"
         }
       ]
     },
@@ -4443,12 +4622,12 @@
       "holdingAsset": "DAO participation",
       "payoutAsset": "QDOGE",
       "from": 198,
-      "to": 243,
+      "to": 244,
       "totals": {
-        "QDOGE": "681142"
+        "QDOGE": "685570"
       },
       "recipients": 115,
-      "payouts": 4297,
+      "payouts": 4405,
       "epochs": [
         {
           "epoch": 198,
@@ -4827,6 +5006,15 @@
           "recipients": 108,
           "payouts": 108,
           "rate": "55"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QDOGE": "4428"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "41"
         }
       ]
     },
@@ -4836,12 +5024,12 @@
       "holdingAsset": "DAO participation",
       "payoutAsset": "QHEART",
       "from": 196,
-      "to": 243,
+      "to": 244,
       "totals": {
-        "QHEART": "3952846"
+        "QHEART": "3982762"
       },
       "recipients": 119,
-      "payouts": 3008,
+      "payouts": 3116,
       "epochs": [
         {
           "epoch": 196,
@@ -5130,6 +5318,15 @@
           "recipients": 108,
           "payouts": 108,
           "rate": "277"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QHEART": "29916"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "277"
         }
       ]
     },
@@ -5139,12 +5336,12 @@
       "holdingAsset": "DAO participation",
       "payoutAsset": "QXMR",
       "from": 193,
-      "to": 243,
+      "to": 244,
       "totals": {
-        "QXMR": "7093231"
+        "QXMR": "7113211"
       },
       "recipients": 120,
-      "payouts": 3270,
+      "payouts": 3378,
       "epochs": [
         {
           "epoch": 193,
@@ -5451,6 +5648,15 @@
           "recipients": 108,
           "payouts": 108,
           "rate": "92"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QXMR": "19980"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "185"
         }
       ]
     },
@@ -5460,12 +5666,12 @@
       "holdingAsset": "DAO participation",
       "payoutAsset": "BORZ",
       "from": 240,
-      "to": 242,
+      "to": 244,
       "totals": {
-        "BORZ": "13833"
+        "BORZ": "14805"
       },
       "recipients": 109,
-      "payouts": 325,
+      "payouts": 433,
       "epochs": [
         {
           "epoch": 240,
@@ -5493,6 +5699,15 @@
           "recipients": 108,
           "payouts": 108,
           "rate": "92"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "BORZ": "972"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "9"
         }
       ]
     },
@@ -6208,6 +6423,55 @@
           "rate": "1"
         }
       ]
+    },
+    {
+      "id": "qraffle-shares-holi",
+      "name": "QRAFFLE Shareholders \u00b7 HOLI",
+      "holdingAsset": "QRAFFLE shares",
+      "payoutAsset": "HOLI",
+      "supply": 676,
+      "from": 244,
+      "to": 244,
+      "totals": {
+        "HOLI": "1352"
+      },
+      "recipients": 58,
+      "payouts": 58,
+      "epochs": [
+        {
+          "epoch": 244,
+          "totals": {
+            "HOLI": "1352"
+          },
+          "recipients": 58,
+          "payouts": 58,
+          "rate": "2"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-dao-holi",
+      "name": "QRAFFLE DAO \u00b7 HOLI",
+      "holdingAsset": "DAO participation",
+      "payoutAsset": "HOLI",
+      "from": 244,
+      "to": 244,
+      "totals": {
+        "HOLI": "972"
+      },
+      "recipients": 108,
+      "payouts": 108,
+      "epochs": [
+        {
+          "epoch": 244,
+          "totals": {
+            "HOLI": "972"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "9"
+        }
+      ]
     }
   ],
   "epochs": [
@@ -6805,7 +7069,23 @@
       },
       "recipients": 642,
       "payouts": 2150
+    },
+    {
+      "epoch": 244,
+      "totals": {
+        "BITE": "7648",
+        "BORZ": "2324",
+        "HOLI": "2324",
+        "QDOGE": "8087956",
+        "QHEART": "77912",
+        "QPX": "4648",
+        "QTREAT": "15",
+        "QUBIC": "274162676",
+        "QXMR": "51752"
+      },
+      "recipients": 633,
+      "payouts": 2315
     }
   ],
-  "dataVersion": "caa1d204c1d27f9c"
+  "dataVersion": "db7c87dba24f01ce"
 }

@@ -2,6 +2,7 @@ import json
 import struct
 import tempfile
 import unittest
+from collections import Counter
 from pathlib import Path
 from unittest.mock import patch
 
@@ -110,6 +111,49 @@ class LiveTests(unittest.TestCase):
         logs = sample()
         logs.insert(9, qu(bob.QTREAT, C, 20000000))
         self.assertEqual(parse(logs), parse(sample()))
+
+    def test_qtreat_bonus_uses_ownership_transfers_only(self):
+        body = dict(sourcePublicKey=bob.QTREAT, destinationPublicKey=C,
+                    issuerPublicKey=bob.QDOGE, assetName="QTREAT", numberOfShares=1)
+        logs = sample() + [
+            dict(type=2, body=body), dict(type=3, body=body),
+            dict(type=2, body=dict(body, issuerPublicKey=B)),
+            dict(type=2, body=dict(body, sourcePublicKey=A)),
+            dict(type=2, body=dict(body, assetName="QDOGE")),
+        ]
+        rows = live.parse(244, logs, {C: 50000000}, {A: 2300}, lambda _: {B: 200}, bonuses={C: 1})
+        bonus = [r for r in rows if r["stream"] == "qdoge-staking-qtreat"]
+        self.assertEqual([(r["wallet"], r["amount"], r["balance"]) for r in bonus],
+                         [(C, "1", "50000000")])
+        self.assertEqual(sum(int(r["amount"]) for r in rows if r["stream"] == "qdoge-staking"), 19999999)
+        self.assertEqual(len(parse(sample())), len(rows) - 1)
+
+    def test_raffle_prize_excluded_even_when_combined_with_regular_reward(self):
+        stake = {C: 50_000_000}
+        body = dict(sourcePublicKey=bob.QTREAT, destinationPublicKey=C,
+                    issuerPublicKey=bob.QDOGE, assetName="QTREAT", numberOfShares=2)
+        def rewards(history, previous=0):
+            due = live.regular_bonuses(history, Counter({C: previous}))
+            rows = live.parse(244, sample() + [dict(type=2, body=body)], stake, {A: 2300},
+                              lambda _: {B: 200}, bonuses=due)
+            return [r["amount"] for r in rows if r["stream"] == "qdoge-staking-qtreat"]
+        self.assertEqual(rewards([stake] * 8), [])
+        self.assertEqual(rewards([stake] * 11 + [{C: 49_999_999}, stake]), [])
+        self.assertEqual(rewards([stake] * 12), ["1"])
+        self.assertEqual(rewards([stake] * 13, 1), [])
+        self.assertEqual(rewards([stake] * 24, 1), ["1"])
+        self.assertEqual(rewards([stake] * 60, 4), [])
+
+    def test_pre_staking_qx_fee_and_first_qpay_reward(self):
+        logs = sample()
+        logs.insert(8, qu(bob.QTREAT, bob.QX, 100))
+        logs.insert(8, qu(bob.QPAYHUB, C, 1))
+        tokens = {A: 2300}
+        batch = live.parse(244, logs, {C: 10000000}, tokens, lambda _: {B: 200}, lambda _: 100)
+        self.assertEqual(tokens[C], 100)
+        self.assertEqual([r["wallet"] for r in batch if r["stream"] == "qdoge-staking"], [C])
+        with self.assertRaisesRegex(ValueError, "QPAY balances"):
+            live.parse(244, logs, {C: 10000000}, {A: 2300}, lambda _: {B: 200}, lambda _: 10)
 
     def test_open_epoch_does_not_write(self):
         with patch.object(bob, "request", return_value={"currentProcessingEpoch": 243}), \

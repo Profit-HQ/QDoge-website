@@ -12,6 +12,7 @@ STREAMS = {
     "qpayhub": ("QPAYHUB shares", "QPAYHUB shares", "QUBIC"),
     "qtreat-sc": ("QTREAT SC shares", "QTREAT SC shares", "QUBIC"),
     "qdoge-staking": ("QDOGE staking", "staked QDOGE", "QUBIC"),
+    "qdoge-staking-qtreat": ("QDOGE staking · QTREAT bonus", "staked QDOGE", "QTREAT"),
     "nft-airdrops": ("QDOGE NFT airdrops", "NFT", "QDOGE"),
 }
 NFT_RARITIES = [

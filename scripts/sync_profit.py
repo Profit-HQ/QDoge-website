@@ -8,7 +8,7 @@ from pathlib import Path
 
 import profit_bob as bob
 import profit_history as history
-from profit_epoch import parse
+from profit_epoch import parse, regular_bonuses
 
 ROOT = history.ROOT / "public/data/profit-hq"
 
@@ -40,7 +40,7 @@ def publish(root, summary, epoch, batch, state, *, airdrop=False):
             _, role, symbol = stream.split("-")
             dao = role == "dao"
             asset = symbol.upper()
-            history.STREAMS[stream] = (f"QRAFFLE {'DAO' if dao else 'Shareholders'} В· {asset}",
+            history.STREAMS[stream] = (f"QRAFFLE {'DAO' if dao else 'Shareholders'} · {asset}",
                                        "DAO participation" if dao else "QRAFFLE shares", asset)
     updated, shards = history.indexes(records)
     updated["dataVersion"] = hashlib.sha256(json.dumps(records, sort_keys=True).encode()).hexdigest()[:16]
@@ -56,6 +56,21 @@ def publish(root, summary, epoch, batch, state, *, airdrop=False):
         options = {"indent": 2} if target.name == "summary.json" else {"separators": (",", ":")}
         tmp.write_text(json.dumps(data, **options), encoding="utf-8")
         tmp.replace(target)
+
+
+def staking_bonuses(epoch, stakes):
+    snapshots = []
+    paid = Counter()
+    for past in range(233, epoch):
+        rows = read(ROOT / "epochs" / f"{past}.json")
+        if past < 233 + 52:
+            snapshots.append(holdings(rows, "qdoge-staking"))
+        for row in rows:
+            if row["stream"] == "qdoge-staking-qtreat":
+                paid[row["wallet"]] += int(row["amount"])
+    if epoch < 233 + 52:
+        snapshots.append(stakes)
+    return regular_bonuses(snapshots, paid)
 
 
 def collect(epoch, state, statuses, archive):
@@ -84,7 +99,9 @@ def collect(epoch, state, statuses, archive):
             print(f"Validated {len(logs)} logs. Reading balance changes", flush=True)
             stakes, tokens = bob.balances(info, state["stakes"], state["tokens"], node)
             print("Checking NFT counts and dividend distributions", flush=True)
-            batch = parse(epoch, logs, stakes, tokens, snapshot)
+            batch = parse(epoch, logs, stakes, tokens, snapshot,
+                          lambda wallet: bob.unchanged_qpay_balance(wallet, epoch, node),
+                          bonuses=staking_bonuses(epoch, stakes))
             return batch, dict(epoch=epoch, stakes=stakes, tokens=tokens)
         except bob.NODE_ERRORS as exc:
             print(f"Skipping {node}: {exc}", flush=True)

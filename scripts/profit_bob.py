@@ -146,8 +146,8 @@ def airdrop_transfers(epoch, node, amounts):
             yield row
 
 
-def check_unpaid_sender(wallet, epoch, node):
-    """A holder missing from the initial payout list may have transferred dust."""
+def unchanged_qpay_balance(wallet, epoch, node):
+    """Recover a missing snapshot only if no subsequent QPAY movement occurred."""
     current = request("/status", node=node)["currentProcessingEpoch"]
     check(current == epoch + 1, "Cannot verify historical QPAY dust against current state")
     now = request(f"/epochinfo/{current}", node=node)
@@ -160,8 +160,13 @@ def check_unpaid_sender(wallet, epoch, node):
             query[topic] = wallet
             check(request("/findLog", query, node=node) == [], "QPAY moved after snapshot")
     balance = request(f"/asset/{wallet}/{QPAY_ISSUER}/QPAY/1", node=node)
-    check(balance["ownershipBalance"] in (-1, 0) and balance["possessionBalance"] in (-1, 0),
-          "Unresolved QPAY balance")
+    check(balance["ownershipBalance"] == balance["possessionBalance"]
+          and balance["ownershipBalance"] >= -1, "Unresolved QPAY balance")
+    return max(0, balance["ownershipBalance"])
+
+
+def check_unpaid_sender(wallet, epoch, node):
+    check(unchanged_qpay_balance(wallet, epoch, node) == 0, "Unresolved QPAY balance")
 
 
 def balances(info, stakes, tokens, node):

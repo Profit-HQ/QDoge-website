@@ -1,6 +1,7 @@
 'use client';
 
 import { TreasuryHoldings } from '@/components/treasury-holdings';
+import { DividendsNavigation } from '@/components/dividends-navigation';
 import { MagicCard } from '@/components/ui/magic-card';
 import {
   DIVIDEND_PROJECTS,
@@ -243,6 +244,7 @@ export function DividendsPageContent() {
       <div className='absolute inset-0 bg-[radial-gradient(circle_at_80%_70%,rgba(188,19,254,0.12),transparent_55%)] pointer-events-none' />
 
       <div className='relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16 md:pt-32 md:pb-24'>
+        <DividendsNavigation />
         <Link
           href='/'
           className='inline-flex items-center gap-2 text-sm text-muted-text hover:text-cyan-400 transition-colors font-mono uppercase tracking-wider mb-8'
@@ -501,7 +503,7 @@ export function DividendsPageContent() {
                 Raw per-epoch data
               </h2>
               <p className='mt-1 text-sm text-cyan-100/70 font-mono'>
-                Every project, every epoch — the actual source behind the numbers above
+                Every project, every epoch — payout history by project
               </p>
             </div>
             <ChevronDown

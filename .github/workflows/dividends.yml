@@ -1,0 +1,38 @@
+name: Sync Profit HQ dividends
+on:
+  schedule:
+    - cron: '17,47 12-18 * * 3'
+    - cron: '17 3 * * *'
+    - cron: '37 0,6,12,18 * * 4,5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+concurrency:
+  group: profit-hq-dividends
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch closed epochs and pending NFT rewards
+        env:
+          BOB_URL: ${{ vars.BOB_URL }}
+        run: python scripts/sync_profit.py
+      - name: Check published indexes and payout rules
+        run: python -m unittest discover -s scripts -p 'test_profit*.py'
+      - name: Commit only validated dividend data
+        run: |
+          git add -- public/data/profit-hq
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Profit HQ dividend history"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

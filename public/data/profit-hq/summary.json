@@ -1,0 +1,7091 @@
+{
+  "schemaVersion": 2,
+  "nftRarities": [
+    {
+      "name": "Legendary",
+      "supply": 2,
+      "boost": 10,
+      "weeklyQdoge": "240380"
+    },
+    {
+      "name": "Epic",
+      "supply": 6,
+      "boost": 5,
+      "weeklyQdoge": "120190"
+    },
+    {
+      "name": "Rare",
+      "supply": 22,
+      "boost": 3,
+      "weeklyQdoge": "72114"
+    },
+    {
+      "name": "Uncommon",
+      "supply": 50,
+      "boost": 2,
+      "weeklyQdoge": "48076"
+    },
+    {
+      "name": "Common",
+      "supply": 120,
+      "boost": 1,
+      "weeklyQdoge": "24038"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "BITE": "250629",
+    "BORZ": "37789",
+    "CFB": "879864",
+    "CODED": "2887858",
+    "GARTH": "1442184",
+    "HOLI": "2324",
+    "QCAP": "41",
+    "QDOGE": "357433578",
+    "QFOF": "355876",
+    "QHEART": "6996421",
+    "QMINE": "1402",
+    "QPX": "29925",
+    "QTREAT": "15",
+    "QUBIC": "11451649915",
+    "QXMR": "4615537960",
+    "SATOSHI": "340325",
+    "SPIG": "14737",
+    "STATSY": "693226"
+  },
+  "recipients": 963,
+  "payouts": 63212,
+  "streams": [
+    {
+      "id": "qtreat",
+      "name": "QTREAT token",
+      "holdingAsset": "QTREAT",
+      "payoutAsset": "QUBIC",
+      "from": 198,
+      "to": 244,
+      "totals": {
+        "QUBIC": "9023373805"
+      },
+      "recipients": 389,
+      "payouts": 8944,
+      "epochs": [
+        {
+          "epoch": 198,
+          "totals": {
+            "QUBIC": "6633526"
+          },
+          "recipients": 96,
+          "payouts": 96,
+          "rate": null
+        },
+        {
+          "epoch": 199,
+          "totals": {
+            "QUBIC": "8430786"
+          },
+          "recipients": 104,
+          "payouts": 104,
+          "rate": null
+        },
+        {
+          "epoch": 200,
+          "totals": {
+            "QUBIC": "17672600"
+          },
+          "recipients": 111,
+          "payouts": 111,
+          "rate": null
+        },
+        {
+          "epoch": 201,
+          "totals": {
+            "QUBIC": "154097120"
+          },
+          "recipients": 116,
+          "payouts": 117,
+          "rate": null
+        },
+        {
+          "epoch": 202,
+          "totals": {
+            "QUBIC": "194207664"
+          },
+          "recipients": 106,
+          "payouts": 116,
+          "rate": null
+        },
+        {
+          "epoch": 203,
+          "totals": {
+            "QUBIC": "169449568"
+          },
+          "recipients": 112,
+          "payouts": 112,
+          "rate": null
+        },
+        {
+          "epoch": 204,
+          "totals": {
+            "QUBIC": "174752768"
+          },
+          "recipients": 117,
+          "payouts": 117,
+          "rate": null
+        },
+        {
+          "epoch": 205,
+          "totals": {
+            "QUBIC": "172912452"
+          },
+          "recipients": 114,
+          "payouts": 114,
+          "rate": null
+        },
+        {
+          "epoch": 206,
+          "totals": {
+            "QUBIC": "189879492"
+          },
+          "recipients": 124,
+          "payouts": 124,
+          "rate": null
+        },
+        {
+          "epoch": 207,
+          "totals": {
+            "QUBIC": "180354044"
+          },
+          "recipients": 143,
+          "payouts": 143,
+          "rate": null
+        },
+        {
+          "epoch": 208,
+          "totals": {
+            "QUBIC": "192784953"
+          },
+          "recipients": 156,
+          "payouts": 156,
+          "rate": null
+        },
+        {
+          "epoch": 209,
+          "totals": {
+            "QUBIC": "187122089"
+          },
+          "recipients": 161,
+          "payouts": 192,
+          "rate": null
+        },
+        {
+          "epoch": 210,
+          "totals": {
+            "QUBIC": "181986750"
+          },
+          "recipients": 155,
+          "payouts": 155,
+          "rate": null
+        },
+        {
+          "epoch": 211,
+          "totals": {
+            "QUBIC": "207715226"
+          },
+          "recipients": 179,
+          "payouts": 179,
+          "rate": null
+        },
+        {
+          "epoch": 212,
+          "totals": {
+            "QUBIC": "191315430"
+          },
+          "recipients": 192,
+          "payouts": 192,
+          "rate": null
+        },
+        {
+          "epoch": 213,
+          "totals": {
+            "QUBIC": "188399605"
+          },
+          "recipients": 194,
+          "payouts": 194,
+          "rate": null
+        },
+        {
+          "epoch": 214,
+          "totals": {
+            "QUBIC": "186323697"
+          },
+          "recipients": 182,
+          "payouts": 192,
+          "rate": null
+        },
+        {
+          "epoch": 215,
+          "totals": {
+            "QUBIC": "184917267"
+          },
+          "recipients": 200,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 216,
+          "totals": {
+            "QUBIC": "197204917"
+          },
+          "recipients": 184,
+          "payouts": 184,
+          "rate": null
+        },
+        {
+          "epoch": 217,
+          "totals": {
+            "QUBIC": "193065516"
+          },
+          "recipients": 193,
+          "payouts": 193,
+          "rate": null
+        },
+        {
+          "epoch": 218,
+          "totals": {
+            "QUBIC": "190531440"
+          },
+          "recipients": 197,
+          "payouts": 197,
+          "rate": null
+        },
+        {
+          "epoch": 219,
+          "totals": {
+            "QUBIC": "192829332"
+          },
+          "recipients": 199,
+          "payouts": 199,
+          "rate": null
+        },
+        {
+          "epoch": 220,
+          "totals": {
+            "QUBIC": "208868526"
+          },
+          "recipients": 190,
+          "payouts": 190,
+          "rate": null
+        },
+        {
+          "epoch": 221,
+          "totals": {
+            "QUBIC": "191699280"
+          },
+          "recipients": 207,
+          "payouts": 207,
+          "rate": null
+        },
+        {
+          "epoch": 222,
+          "totals": {
+            "QUBIC": "193459648"
+          },
+          "recipients": 208,
+          "payouts": 208,
+          "rate": null
+        },
+        {
+          "epoch": 223,
+          "totals": {
+            "QUBIC": "216662702"
+          },
+          "recipients": 230,
+          "payouts": 230,
+          "rate": null
+        },
+        {
+          "epoch": 224,
+          "totals": {
+            "QUBIC": "192770370"
+          },
+          "recipients": 228,
+          "payouts": 233,
+          "rate": null
+        },
+        {
+          "epoch": 225,
+          "totals": {
+            "QUBIC": "213943594"
+          },
+          "recipients": 225,
+          "payouts": 230,
+          "rate": null
+        },
+        {
+          "epoch": 226,
+          "totals": {
+            "QUBIC": "207192492"
+          },
+          "recipients": 225,
+          "payouts": 228,
+          "rate": null
+        },
+        {
+          "epoch": 227,
+          "totals": {
+            "QUBIC": "209207550"
+          },
+          "recipients": 235,
+          "payouts": 235,
+          "rate": null
+        },
+        {
+          "epoch": 228,
+          "totals": {
+            "QUBIC": "206361440"
+          },
+          "recipients": 220,
+          "payouts": 235,
+          "rate": null
+        },
+        {
+          "epoch": 229,
+          "totals": {
+            "QUBIC": "217718770"
+          },
+          "recipients": 218,
+          "payouts": 218,
+          "rate": null
+        },
+        {
+          "epoch": 230,
+          "totals": {
+            "QUBIC": "217945334"
+          },
+          "recipients": 223,
+          "payouts": 223,
+          "rate": null
+        },
+        {
+          "epoch": 231,
+          "totals": {
+            "QUBIC": "219946056"
+          },
+          "recipients": 228,
+          "payouts": 228,
+          "rate": null
+        },
+        {
+          "epoch": 232,
+          "totals": {
+            "QUBIC": "272764416"
+          },
+          "recipients": 235,
+          "payouts": 235,
+          "rate": null
+        },
+        {
+          "epoch": 233,
+          "totals": {
+            "QUBIC": "229982065"
+          },
+          "recipients": 228,
+          "payouts": 228,
+          "rate": null
+        },
+        {
+          "epoch": 234,
+          "totals": {
+            "QUBIC": "354778706"
+          },
+          "recipients": 218,
+          "payouts": 218,
+          "rate": null
+        },
+        {
+          "epoch": 235,
+          "totals": {
+            "QUBIC": "197342221"
+          },
+          "recipients": 211,
+          "payouts": 211,
+          "rate": null
+        },
+        {
+          "epoch": 236,
+          "totals": {
+            "QUBIC": "189205536"
+          },
+          "recipients": 216,
+          "payouts": 216,
+          "rate": null
+        },
+        {
+          "epoch": 237,
+          "totals": {
+            "QUBIC": "196088494"
+          },
+          "recipients": 221,
+          "payouts": 221,
+          "rate": null
+        },
+        {
+          "epoch": 238,
+          "totals": {
+            "QUBIC": "276144164"
+          },
+          "recipients": 223,
+          "payouts": 223,
+          "rate": null
+        },
+        {
+          "epoch": 239,
+          "totals": {
+            "QUBIC": "244324508"
+          },
+          "recipients": 222,
+          "payouts": 222,
+          "rate": null
+        },
+        {
+          "epoch": 240,
+          "totals": {
+            "QUBIC": "227330631"
+          },
+          "recipients": 225,
+          "payouts": 225,
+          "rate": null
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "QUBIC": "200300754"
+          },
+          "recipients": 225,
+          "payouts": 225,
+          "rate": null
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "QUBIC": "203955047"
+          },
+          "recipients": 226,
+          "payouts": 226,
+          "rate": null
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "QUBIC": "181995700"
+          },
+          "recipients": 226,
+          "payouts": 226,
+          "rate": null
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QUBIC": "190799559"
+          },
+          "recipients": 216,
+          "payouts": 216,
+          "rate": null
+        }
+      ]
+    },
+    {
+      "id": "nft",
+      "name": "QDOGE NFT dividends",
+      "holdingAsset": "NFT",
+      "payoutAsset": "QUBIC",
+      "from": 201,
+      "to": 244,
+      "totals": {
+        "QUBIC": "918626939"
+      },
+      "recipients": 118,
+      "payouts": 3513,
+      "epochs": [
+        {
+          "epoch": 201,
+          "totals": {
+            "QUBIC": "64807200"
+          },
+          "recipients": 90,
+          "payouts": 90,
+          "rate": null
+        },
+        {
+          "epoch": 202,
+          "totals": {
+            "QUBIC": "63779200"
+          },
+          "recipients": 83,
+          "payouts": 83,
+          "rate": null
+        },
+        {
+          "epoch": 203,
+          "totals": {
+            "QUBIC": "43416800"
+          },
+          "recipients": 72,
+          "payouts": 72,
+          "rate": null
+        },
+        {
+          "epoch": 204,
+          "totals": {
+            "QUBIC": "46476800"
+          },
+          "recipients": 77,
+          "payouts": 77,
+          "rate": null
+        },
+        {
+          "epoch": 205,
+          "totals": {
+            "QUBIC": "42122400"
+          },
+          "recipients": 77,
+          "payouts": 77,
+          "rate": null
+        },
+        {
+          "epoch": 206,
+          "totals": {
+            "QUBIC": "38024600"
+          },
+          "recipients": 78,
+          "payouts": 78,
+          "rate": null
+        },
+        {
+          "epoch": 207,
+          "totals": {
+            "QUBIC": "31257200"
+          },
+          "recipients": 79,
+          "payouts": 79,
+          "rate": null
+        },
+        {
+          "epoch": 208,
+          "totals": {
+            "QUBIC": "30919800"
+          },
+          "recipients": 79,
+          "payouts": 79,
+          "rate": null
+        },
+        {
+          "epoch": 209,
+          "totals": {
+            "QUBIC": "25580600"
+          },
+          "recipients": 78,
+          "payouts": 78,
+          "rate": null
+        },
+        {
+          "epoch": 210,
+          "totals": {
+            "QUBIC": "23650000"
+          },
+          "recipients": 78,
+          "payouts": 78,
+          "rate": null
+        },
+        {
+          "epoch": 211,
+          "totals": {
+            "QUBIC": "24698600"
+          },
+          "recipients": 77,
+          "payouts": 77,
+          "rate": null
+        },
+        {
+          "epoch": 212,
+          "totals": {
+            "QUBIC": "20516400"
+          },
+          "recipients": 79,
+          "payouts": 79,
+          "rate": null
+        },
+        {
+          "epoch": 213,
+          "totals": {
+            "QUBIC": "17900200"
+          },
+          "recipients": 79,
+          "payouts": 79,
+          "rate": null
+        },
+        {
+          "epoch": 214,
+          "totals": {
+            "QUBIC": "17719800"
+          },
+          "recipients": 78,
+          "payouts": 78,
+          "rate": null
+        },
+        {
+          "epoch": 215,
+          "totals": {
+            "QUBIC": "17519400"
+          },
+          "recipients": 78,
+          "payouts": 78,
+          "rate": null
+        },
+        {
+          "epoch": 216,
+          "totals": {
+            "QUBIC": "17952200"
+          },
+          "recipients": 78,
+          "payouts": 78,
+          "rate": null
+        },
+        {
+          "epoch": 217,
+          "totals": {
+            "QUBIC": "16333800"
+          },
+          "recipients": 78,
+          "payouts": 78,
+          "rate": null
+        },
+        {
+          "epoch": 218,
+          "totals": {
+            "QUBIC": "16038000"
+          },
+          "recipients": 78,
+          "payouts": 78,
+          "rate": null
+        },
+        {
+          "epoch": 219,
+          "totals": {
+            "QUBIC": "13977744"
+          },
+          "recipients": 73,
+          "payouts": 73,
+          "rate": null
+        },
+        {
+          "epoch": 220,
+          "totals": {
+            "QUBIC": "16756400"
+          },
+          "recipients": 79,
+          "payouts": 79,
+          "rate": null
+        },
+        {
+          "epoch": 221,
+          "totals": {
+            "QUBIC": "14689600"
+          },
+          "recipients": 79,
+          "payouts": 79,
+          "rate": null
+        },
+        {
+          "epoch": 222,
+          "totals": {
+            "QUBIC": "14745400"
+          },
+          "recipients": 79,
+          "payouts": 79,
+          "rate": null
+        },
+        {
+          "epoch": 223,
+          "totals": {
+            "QUBIC": "15371600"
+          },
+          "recipients": 79,
+          "payouts": 79,
+          "rate": null
+        },
+        {
+          "epoch": 224,
+          "totals": {
+            "QUBIC": "13542000"
+          },
+          "recipients": 79,
+          "payouts": 79,
+          "rate": null
+        },
+        {
+          "epoch": 225,
+          "totals": {
+            "QUBIC": "14210800"
+          },
+          "recipients": 80,
+          "payouts": 80,
+          "rate": null
+        },
+        {
+          "epoch": 226,
+          "totals": {
+            "QUBIC": "13462800"
+          },
+          "recipients": 80,
+          "payouts": 80,
+          "rate": null
+        },
+        {
+          "epoch": 227,
+          "totals": {
+            "QUBIC": "13385000"
+          },
+          "recipients": 80,
+          "payouts": 80,
+          "rate": null
+        },
+        {
+          "epoch": 228,
+          "totals": {
+            "QUBIC": "13094000"
+          },
+          "recipients": 80,
+          "payouts": 80,
+          "rate": null
+        },
+        {
+          "epoch": 229,
+          "totals": {
+            "QUBIC": "13736200"
+          },
+          "recipients": 80,
+          "payouts": 80,
+          "rate": null
+        },
+        {
+          "epoch": 230,
+          "totals": {
+            "QUBIC": "13511800"
+          },
+          "recipients": 80,
+          "payouts": 80,
+          "rate": null
+        },
+        {
+          "epoch": 231,
+          "totals": {
+            "QUBIC": "13510200"
+          },
+          "recipients": 80,
+          "payouts": 80,
+          "rate": null
+        },
+        {
+          "epoch": 232,
+          "totals": {
+            "QUBIC": "16798976"
+          },
+          "recipients": 82,
+          "payouts": 82,
+          "rate": null
+        },
+        {
+          "epoch": 233,
+          "totals": {
+            "QUBIC": "14823506"
+          },
+          "recipients": 81,
+          "payouts": 81,
+          "rate": null
+        },
+        {
+          "epoch": 234,
+          "totals": {
+            "QUBIC": "21906615"
+          },
+          "recipients": 82,
+          "payouts": 82,
+          "rate": null
+        },
+        {
+          "epoch": 235,
+          "totals": {
+            "QUBIC": "12444085"
+          },
+          "recipients": 83,
+          "payouts": 83,
+          "rate": null
+        },
+        {
+          "epoch": 236,
+          "totals": {
+            "QUBIC": "11519258"
+          },
+          "recipients": 83,
+          "payouts": 83,
+          "rate": null
+        },
+        {
+          "epoch": 237,
+          "totals": {
+            "QUBIC": "11328006"
+          },
+          "recipients": 83,
+          "payouts": 83,
+          "rate": null
+        },
+        {
+          "epoch": 238,
+          "totals": {
+            "QUBIC": "16818556"
+          },
+          "recipients": 83,
+          "payouts": 83,
+          "rate": null
+        },
+        {
+          "epoch": 239,
+          "totals": {
+            "QUBIC": "13961400"
+          },
+          "recipients": 82,
+          "payouts": 82,
+          "rate": null
+        },
+        {
+          "epoch": 240,
+          "totals": {
+            "QUBIC": "12890821"
+          },
+          "recipients": 82,
+          "payouts": 82,
+          "rate": null
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "QUBIC": "11174257"
+          },
+          "recipients": 82,
+          "payouts": 82,
+          "rate": null
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "QUBIC": "11265039"
+          },
+          "recipients": 82,
+          "payouts": 82,
+          "rate": null
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "QUBIC": "10024455"
+          },
+          "recipients": 82,
+          "payouts": 82,
+          "rate": null
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QUBIC": "10965421"
+          },
+          "recipients": 82,
+          "payouts": 82,
+          "rate": null
+        }
+      ]
+    },
+    {
+      "id": "qpump",
+      "name": "QPUMP shares",
+      "holdingAsset": "QPUMP shares",
+      "payoutAsset": "QUBIC",
+      "supply": 676,
+      "from": 238,
+      "to": 240,
+      "totals": {
+        "QUBIC": "499999344"
+      },
+      "recipients": 79,
+      "payouts": 200,
+      "epochs": [
+        {
+          "epoch": 238,
+          "totals": {
+            "QUBIC": "399999340"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": null
+        },
+        {
+          "epoch": 239,
+          "totals": {
+            "QUBIC": "80000544"
+          },
+          "recipients": 69,
+          "payouts": 69,
+          "rate": null
+        },
+        {
+          "epoch": 240,
+          "totals": {
+            "QUBIC": "19999460"
+          },
+          "recipients": 68,
+          "payouts": 68,
+          "rate": null
+        }
+      ]
+    },
+    {
+      "id": "qpay",
+      "name": "QPAY token",
+      "holdingAsset": "QPAY",
+      "payoutAsset": "QUBIC",
+      "from": 231,
+      "to": 244,
+      "totals": {
+        "QUBIC": "257703276"
+      },
+      "recipients": 412,
+      "payouts": 3825,
+      "epochs": [
+        {
+          "epoch": 231,
+          "totals": {
+            "QUBIC": "27788942"
+          },
+          "recipients": 252,
+          "payouts": 252,
+          "rate": null
+        },
+        {
+          "epoch": 232,
+          "totals": {
+            "QUBIC": "10156954"
+          },
+          "recipients": 262,
+          "payouts": 262,
+          "rate": null
+        },
+        {
+          "epoch": 233,
+          "totals": {
+            "QUBIC": "37613445"
+          },
+          "recipients": 263,
+          "payouts": 263,
+          "rate": null
+        },
+        {
+          "epoch": 234,
+          "totals": {
+            "QUBIC": "14118619"
+          },
+          "recipients": 271,
+          "payouts": 271,
+          "rate": null
+        },
+        {
+          "epoch": 235,
+          "totals": {
+            "QUBIC": "8055842"
+          },
+          "recipients": 265,
+          "payouts": 265,
+          "rate": null
+        },
+        {
+          "epoch": 236,
+          "totals": {
+            "QUBIC": "21245281"
+          },
+          "recipients": 267,
+          "payouts": 267,
+          "rate": null
+        },
+        {
+          "epoch": 237,
+          "totals": {
+            "QUBIC": "655119"
+          },
+          "recipients": 270,
+          "payouts": 270,
+          "rate": null
+        },
+        {
+          "epoch": 238,
+          "totals": {
+            "QUBIC": "21062790"
+          },
+          "recipients": 280,
+          "payouts": 280,
+          "rate": null
+        },
+        {
+          "epoch": 239,
+          "totals": {
+            "QUBIC": "13795611"
+          },
+          "recipients": 285,
+          "payouts": 285,
+          "rate": null
+        },
+        {
+          "epoch": 240,
+          "totals": {
+            "QUBIC": "15285103"
+          },
+          "recipients": 283,
+          "payouts": 283,
+          "rate": null
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "QUBIC": "22309010"
+          },
+          "recipients": 281,
+          "payouts": 281,
+          "rate": null
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "QUBIC": "15114156"
+          },
+          "recipients": 282,
+          "payouts": 282,
+          "rate": null
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "QUBIC": "14041203"
+          },
+          "recipients": 282,
+          "payouts": 282,
+          "rate": null
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QUBIC": "36461201"
+          },
+          "recipients": 282,
+          "payouts": 282,
+          "rate": null
+        }
+      ]
+    },
+    {
+      "id": "qpayhub",
+      "name": "QPAYHUB shares",
+      "holdingAsset": "QPAYHUB shares",
+      "payoutAsset": "QUBIC",
+      "from": 231,
+      "to": 244,
+      "totals": {
+        "QUBIC": "28951052"
+      },
+      "recipients": 138,
+      "payouts": 1242,
+      "epochs": [
+        {
+          "epoch": 231,
+          "totals": {
+            "QUBIC": "3121768"
+          },
+          "recipients": 83,
+          "payouts": 83,
+          "rate": null
+        },
+        {
+          "epoch": 232,
+          "totals": {
+            "QUBIC": "1141088"
+          },
+          "recipients": 82,
+          "payouts": 82,
+          "rate": null
+        },
+        {
+          "epoch": 233,
+          "totals": {
+            "QUBIC": "4225676"
+          },
+          "recipients": 88,
+          "payouts": 88,
+          "rate": null
+        },
+        {
+          "epoch": 234,
+          "totals": {
+            "QUBIC": "1585896"
+          },
+          "recipients": 89,
+          "payouts": 89,
+          "rate": null
+        },
+        {
+          "epoch": 235,
+          "totals": {
+            "QUBIC": "905164"
+          },
+          "recipients": 85,
+          "payouts": 85,
+          "rate": null
+        },
+        {
+          "epoch": 236,
+          "totals": {
+            "QUBIC": "2386956"
+          },
+          "recipients": 86,
+          "payouts": 86,
+          "rate": null
+        },
+        {
+          "epoch": 237,
+          "totals": {
+            "QUBIC": "73008"
+          },
+          "recipients": 89,
+          "payouts": 89,
+          "rate": null
+        },
+        {
+          "epoch": 238,
+          "totals": {
+            "QUBIC": "2366000"
+          },
+          "recipients": 92,
+          "payouts": 92,
+          "rate": null
+        },
+        {
+          "epoch": 239,
+          "totals": {
+            "QUBIC": "1550068"
+          },
+          "recipients": 92,
+          "payouts": 92,
+          "rate": null
+        },
+        {
+          "epoch": 240,
+          "totals": {
+            "QUBIC": "1717040"
+          },
+          "recipients": 92,
+          "payouts": 92,
+          "rate": null
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "QUBIC": "2506608"
+          },
+          "recipients": 91,
+          "payouts": 91,
+          "rate": null
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "QUBIC": "1698112"
+          },
+          "recipients": 91,
+          "payouts": 91,
+          "rate": null
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "QUBIC": "1577108"
+          },
+          "recipients": 91,
+          "payouts": 91,
+          "rate": null
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QUBIC": "4096560"
+          },
+          "recipients": 91,
+          "payouts": 91,
+          "rate": null
+        }
+      ]
+    },
+    {
+      "id": "qtreat-sc",
+      "name": "QTREAT SC shares",
+      "holdingAsset": "QTREAT SC shares",
+      "payoutAsset": "QUBIC",
+      "from": 233,
+      "to": 244,
+      "totals": {
+        "QUBIC": "154196276"
+      },
+      "recipients": 87,
+      "payouts": 694,
+      "epochs": [
+        {
+          "epoch": 233,
+          "totals": {
+            "QUBIC": "12999480"
+          },
+          "recipients": 52,
+          "payouts": 52,
+          "rate": null
+        },
+        {
+          "epoch": 234,
+          "totals": {
+            "QUBIC": "20307040"
+          },
+          "recipients": 54,
+          "payouts": 54,
+          "rate": null
+        },
+        {
+          "epoch": 235,
+          "totals": {
+            "QUBIC": "11659648"
+          },
+          "recipients": 53,
+          "payouts": 53,
+          "rate": null
+        },
+        {
+          "epoch": 236,
+          "totals": {
+            "QUBIC": "11088428"
+          },
+          "recipients": 55,
+          "payouts": 55,
+          "rate": null
+        },
+        {
+          "epoch": 237,
+          "totals": {
+            "QUBIC": "10978916"
+          },
+          "recipients": 56,
+          "payouts": 56,
+          "rate": null
+        },
+        {
+          "epoch": 238,
+          "totals": {
+            "QUBIC": "16418688"
+          },
+          "recipients": 59,
+          "payouts": 59,
+          "rate": null
+        },
+        {
+          "epoch": 239,
+          "totals": {
+            "QUBIC": "13714688"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": null
+        },
+        {
+          "epoch": 240,
+          "totals": {
+            "QUBIC": "12853464"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": null
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "QUBIC": "11209432"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": null
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "QUBIC": "11404120"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": null
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "QUBIC": "10245456"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": null
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QUBIC": "11316916"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": null
+        }
+      ]
+    },
+    {
+      "id": "qdoge-staking",
+      "name": "QDOGE staking",
+      "holdingAsset": "staked QDOGE",
+      "payoutAsset": "QUBIC",
+      "from": 233,
+      "to": 244,
+      "totals": {
+        "QUBIC": "239999040"
+      },
+      "recipients": 46,
+      "payouts": 456,
+      "epochs": [
+        {
+          "epoch": 233,
+          "totals": {
+            "QUBIC": "19999982"
+          },
+          "recipients": 32,
+          "payouts": 32,
+          "rate": null
+        },
+        {
+          "epoch": 234,
+          "totals": {
+            "QUBIC": "19999978"
+          },
+          "recipients": 36,
+          "payouts": 36,
+          "rate": null
+        },
+        {
+          "epoch": 235,
+          "totals": {
+            "QUBIC": "19999975"
+          },
+          "recipients": 39,
+          "payouts": 39,
+          "rate": null
+        },
+        {
+          "epoch": 236,
+          "totals": {
+            "QUBIC": "19999978"
+          },
+          "recipients": 39,
+          "payouts": 39,
+          "rate": null
+        },
+        {
+          "epoch": 237,
+          "totals": {
+            "QUBIC": "19999981"
+          },
+          "recipients": 37,
+          "payouts": 37,
+          "rate": null
+        },
+        {
+          "epoch": 238,
+          "totals": {
+            "QUBIC": "19999983"
+          },
+          "recipients": 39,
+          "payouts": 39,
+          "rate": null
+        },
+        {
+          "epoch": 239,
+          "totals": {
+            "QUBIC": "19999983"
+          },
+          "recipients": 39,
+          "payouts": 39,
+          "rate": null
+        },
+        {
+          "epoch": 240,
+          "totals": {
+            "QUBIC": "19999982"
+          },
+          "recipients": 39,
+          "payouts": 39,
+          "rate": null
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "QUBIC": "19999979"
+          },
+          "recipients": 39,
+          "payouts": 39,
+          "rate": null
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "QUBIC": "19999259"
+          },
+          "recipients": 38,
+          "payouts": 38,
+          "rate": null
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "QUBIC": "19999977"
+          },
+          "recipients": 39,
+          "payouts": 39,
+          "rate": null
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QUBIC": "19999983"
+          },
+          "recipients": 40,
+          "payouts": 40,
+          "rate": null
+        }
+      ]
+    },
+    {
+      "id": "qdoge-staking-qtreat",
+      "name": "QDOGE staking \u00b7 QTREAT bonus",
+      "holdingAsset": "staked QDOGE",
+      "payoutAsset": "QTREAT",
+      "from": 244,
+      "to": 244,
+      "totals": {
+        "QTREAT": "15"
+      },
+      "recipients": 15,
+      "payouts": 15,
+      "epochs": [
+        {
+          "epoch": 244,
+          "totals": {
+            "QTREAT": "15"
+          },
+          "recipients": 15,
+          "payouts": 15,
+          "rate": null
+        }
+      ]
+    },
+    {
+      "id": "nft-airdrops",
+      "name": "QDOGE NFT airdrops",
+      "holdingAsset": "NFT",
+      "payoutAsset": "QDOGE",
+      "supply": 200,
+      "from": 201,
+      "to": 244,
+      "totals": {
+        "QDOGE": "355762400"
+      },
+      "recipients": 117,
+      "payouts": 8774,
+      "epochs": [
+        {
+          "epoch": 201,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 89,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 202,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 83,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 203,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 76,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 204,
+          "totals": {
+            "QDOGE": "8004654"
+          },
+          "recipients": 77,
+          "payouts": 197,
+          "rate": null
+        },
+        {
+          "epoch": 205,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 77,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 206,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 78,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 207,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 79,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 208,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 79,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 209,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 78,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 210,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 78,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 211,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 77,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 212,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 79,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 213,
+          "totals": {
+            "QDOGE": "11586316"
+          },
+          "recipients": 79,
+          "payouts": 272,
+          "rate": null
+        },
+        {
+          "epoch": 214,
+          "totals": {
+            "QDOGE": "7307552"
+          },
+          "recipients": 75,
+          "payouts": 176,
+          "rate": null
+        },
+        {
+          "epoch": 215,
+          "totals": {
+            "QDOGE": "7307552"
+          },
+          "recipients": 74,
+          "payouts": 176,
+          "rate": null
+        },
+        {
+          "epoch": 216,
+          "totals": {
+            "QDOGE": "6346032"
+          },
+          "recipients": 68,
+          "payouts": 152,
+          "rate": null
+        },
+        {
+          "epoch": 217,
+          "totals": {
+            "QDOGE": "6346032"
+          },
+          "recipients": 71,
+          "payouts": 152,
+          "rate": null
+        },
+        {
+          "epoch": 218,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 78,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 219,
+          "totals": {
+            "QDOGE": "9951732"
+          },
+          "recipients": 79,
+          "payouts": 248,
+          "rate": null
+        },
+        {
+          "epoch": 220,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 79,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 221,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 79,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 222,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 79,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 223,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 79,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 224,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 79,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 225,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 80,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 226,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 80,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 227,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 80,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 228,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 80,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 229,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 80,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 230,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 80,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 231,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 80,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 232,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 81,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 233,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 81,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 234,
+          "totals": {
+            "QDOGE": "8148882"
+          },
+          "recipients": 82,
+          "payouts": 201,
+          "rate": null
+        },
+        {
+          "epoch": 235,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 83,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 236,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 83,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 237,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 83,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 238,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 83,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 239,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 82,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 240,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 82,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 82,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 82,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 82,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 82,
+          "payouts": 200,
+          "rate": null
+        }
+      ]
+    },
+    {
+      "id": "qraffle-shares-qubic",
+      "name": "QRAFFLE Shareholders \u00b7 QUBIC",
+      "holdingAsset": "QRAFFLE shares",
+      "payoutAsset": "QUBIC",
+      "supply": 676,
+      "from": 192,
+      "to": 244,
+      "totals": {
+        "QUBIC": "261564468"
+      },
+      "recipients": 139,
+      "payouts": 3258,
+      "epochs": [
+        {
+          "epoch": 192,
+          "totals": {
+            "QUBIC": "5399888"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "7988"
+        },
+        {
+          "epoch": 193,
+          "totals": {
+            "QUBIC": "2842580"
+          },
+          "recipients": 66,
+          "payouts": 66,
+          "rate": "4205"
+        },
+        {
+          "epoch": 194,
+          "totals": {
+            "QUBIC": "1484496"
+          },
+          "recipients": 67,
+          "payouts": 67,
+          "rate": "2196"
+        },
+        {
+          "epoch": 195,
+          "totals": {
+            "QUBIC": "50959584"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "1420"
+        },
+        {
+          "epoch": 196,
+          "totals": {
+            "QUBIC": "5024708"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "7433"
+        },
+        {
+          "epoch": 197,
+          "totals": {
+            "QUBIC": "1439880"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "2130"
+        },
+        {
+          "epoch": 198,
+          "totals": {
+            "QUBIC": "1499368"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "2218"
+        },
+        {
+          "epoch": 199,
+          "totals": {
+            "QUBIC": "899756"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "1331"
+        },
+        {
+          "epoch": 200,
+          "totals": {
+            "QUBIC": "599612"
+          },
+          "recipients": 66,
+          "payouts": 66,
+          "rate": "887"
+        },
+        {
+          "epoch": 201,
+          "totals": {
+            "QUBIC": "1019408"
+          },
+          "recipients": 66,
+          "payouts": 66,
+          "rate": "1508"
+        },
+        {
+          "epoch": 202,
+          "totals": {
+            "QUBIC": "149396"
+          },
+          "recipients": 67,
+          "payouts": 67,
+          "rate": "221"
+        },
+        {
+          "epoch": 203,
+          "totals": {
+            "QUBIC": "899756"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "1331"
+        },
+        {
+          "epoch": 204,
+          "totals": {
+            "QUBIC": "50149060"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "221"
+        },
+        {
+          "epoch": 205,
+          "totals": {
+            "QUBIC": "2999412"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "4437"
+        },
+        {
+          "epoch": 206,
+          "totals": {
+            "QUBIC": "29744"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "44"
+        },
+        {
+          "epoch": 207,
+          "totals": {
+            "QUBIC": "299468"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "443"
+        },
+        {
+          "epoch": 208,
+          "totals": {
+            "QUBIC": "899756"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "1331"
+        },
+        {
+          "epoch": 209,
+          "totals": {
+            "QUBIC": "959920"
+          },
+          "recipients": 59,
+          "payouts": 59,
+          "rate": "1420"
+        },
+        {
+          "epoch": 210,
+          "totals": {
+            "QUBIC": "1999608"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "2958"
+        },
+        {
+          "epoch": 211,
+          "totals": {
+            "QUBIC": "1599416"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "2366"
+        },
+        {
+          "epoch": 212,
+          "totals": {
+            "QUBIC": "2879760"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "4260"
+        },
+        {
+          "epoch": 213,
+          "totals": {
+            "QUBIC": "3119740"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "4615"
+        },
+        {
+          "epoch": 214,
+          "totals": {
+            "QUBIC": "642200"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "946"
+        },
+        {
+          "epoch": 215,
+          "totals": {
+            "QUBIC": "3200184"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "4733"
+        },
+        {
+          "epoch": 216,
+          "totals": {
+            "QUBIC": "3360396"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "4970"
+        },
+        {
+          "epoch": 217,
+          "totals": {
+            "QUBIC": "1600092"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "2366"
+        },
+        {
+          "epoch": 218,
+          "totals": {
+            "QUBIC": "319748"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "473"
+        },
+        {
+          "epoch": 219,
+          "totals": {
+            "QUBIC": "400192"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "591"
+        },
+        {
+          "epoch": 220,
+          "totals": {
+            "QUBIC": "481312"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "710"
+        },
+        {
+          "epoch": 221,
+          "totals": {
+            "QUBIC": "402220"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "591"
+        },
+        {
+          "epoch": 222,
+          "totals": {
+            "QUBIC": "560404"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "828"
+        },
+        {
+          "epoch": 223,
+          "totals": {
+            "QUBIC": "3701564"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "946"
+        },
+        {
+          "epoch": 224,
+          "totals": {
+            "QUBIC": "644228"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "946"
+        },
+        {
+          "epoch": 225,
+          "totals": {
+            "QUBIC": "561756"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "828"
+        },
+        {
+          "epoch": 226,
+          "totals": {
+            "QUBIC": "482664"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "710"
+        },
+        {
+          "epoch": 227,
+          "totals": {
+            "QUBIC": "400868"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "591"
+        },
+        {
+          "epoch": 228,
+          "totals": {
+            "QUBIC": "721292"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "1065"
+        },
+        {
+          "epoch": 229,
+          "totals": {
+            "QUBIC": "883532"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "1301"
+        },
+        {
+          "epoch": 230,
+          "totals": {
+            "QUBIC": "483340"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "710"
+        },
+        {
+          "epoch": 231,
+          "totals": {
+            "QUBIC": "401544"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "591"
+        },
+        {
+          "epoch": 232,
+          "totals": {
+            "QUBIC": "482664"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "710"
+        },
+        {
+          "epoch": 233,
+          "totals": {
+            "QUBIC": "402896"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "591"
+        },
+        {
+          "epoch": 234,
+          "totals": {
+            "QUBIC": "481988"
+          },
+          "recipients": 64,
+          "payouts": 64,
+          "rate": "710"
+        },
+        {
+          "epoch": 235,
+          "totals": {
+            "QUBIC": "400868"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "591"
+        },
+        {
+          "epoch": 236,
+          "totals": {
+            "QUBIC": "406952"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "591"
+        },
+        {
+          "epoch": 237,
+          "totals": {
+            "QUBIC": "404924"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "591"
+        },
+        {
+          "epoch": 238,
+          "totals": {
+            "QUBIC": "50401884"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "591"
+        },
+        {
+          "epoch": 239,
+          "totals": {
+            "QUBIC": "323804"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "473"
+        },
+        {
+          "epoch": 240,
+          "totals": {
+            "QUBIC": "323128"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "473"
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "QUBIC": "50565476"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "828"
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "QUBIC": "322452"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "473"
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "QUBIC": "322452"
+          },
+          "recipients": 59,
+          "payouts": 59,
+          "rate": "473"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QUBIC": "323128"
+          },
+          "recipients": 58,
+          "payouts": 58,
+          "rate": "473"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-shares-qpx",
+      "name": "QRAFFLE Shareholders \u00b7 QPX",
+      "holdingAsset": "QRAFFLE shares",
+      "payoutAsset": "QPX",
+      "supply": 676,
+      "from": 240,
+      "to": 244,
+      "totals": {
+        "QPX": "18252"
+      },
+      "recipients": 63,
+      "payouts": 297,
+      "epochs": [
+        {
+          "epoch": 240,
+          "totals": {
+            "QPX": "1352"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "2"
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "QPX": "4732"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "7"
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "QPX": "4732"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "7"
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "QPX": "4732"
+          },
+          "recipients": 59,
+          "payouts": 59,
+          "rate": "7"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QPX": "2704"
+          },
+          "recipients": 58,
+          "payouts": 58,
+          "rate": "4"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-shares-bite",
+      "name": "QRAFFLE Shareholders \u00b7 BITE",
+      "holdingAsset": "QRAFFLE shares",
+      "payoutAsset": "BITE",
+      "supply": 676,
+      "from": 212,
+      "to": 244,
+      "totals": {
+        "BITE": "151424"
+      },
+      "recipients": 86,
+      "payouts": 1458,
+      "epochs": [
+        {
+          "epoch": 212,
+          "totals": {
+            "BITE": "7436"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "11"
+        },
+        {
+          "epoch": 213,
+          "totals": {
+            "BITE": "2028"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "3"
+        },
+        {
+          "epoch": 223,
+          "totals": {
+            "BITE": "12168"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "18"
+        },
+        {
+          "epoch": 224,
+          "totals": {
+            "BITE": "5408"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "8"
+        },
+        {
+          "epoch": 225,
+          "totals": {
+            "BITE": "5408"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "8"
+        },
+        {
+          "epoch": 226,
+          "totals": {
+            "BITE": "1352"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "2"
+        },
+        {
+          "epoch": 227,
+          "totals": {
+            "BITE": "1352"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "2"
+        },
+        {
+          "epoch": 228,
+          "totals": {
+            "BITE": "2704"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "4"
+        },
+        {
+          "epoch": 229,
+          "totals": {
+            "BITE": "15548"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "23"
+        },
+        {
+          "epoch": 230,
+          "totals": {
+            "BITE": "12168"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "18"
+        },
+        {
+          "epoch": 231,
+          "totals": {
+            "BITE": "6084"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "9"
+        },
+        {
+          "epoch": 232,
+          "totals": {
+            "BITE": "6084"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "9"
+        },
+        {
+          "epoch": 233,
+          "totals": {
+            "BITE": "4732"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "7"
+        },
+        {
+          "epoch": 234,
+          "totals": {
+            "BITE": "6084"
+          },
+          "recipients": 64,
+          "payouts": 64,
+          "rate": "9"
+        },
+        {
+          "epoch": 235,
+          "totals": {
+            "BITE": "4732"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "7"
+        },
+        {
+          "epoch": 236,
+          "totals": {
+            "BITE": "6084"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "9"
+        },
+        {
+          "epoch": 237,
+          "totals": {
+            "BITE": "7436"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "11"
+        },
+        {
+          "epoch": 238,
+          "totals": {
+            "BITE": "6084"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "9"
+        },
+        {
+          "epoch": 239,
+          "totals": {
+            "BITE": "4732"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "7"
+        },
+        {
+          "epoch": 240,
+          "totals": {
+            "BITE": "6084"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "9"
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "BITE": "10816"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "16"
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "BITE": "6084"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "9"
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "BITE": "6084"
+          },
+          "recipients": 59,
+          "payouts": 59,
+          "rate": "9"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "BITE": "4732"
+          },
+          "recipients": 58,
+          "payouts": 58,
+          "rate": "7"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-shares-qdoge",
+      "name": "QRAFFLE Shareholders \u00b7 QDOGE",
+      "holdingAsset": "QRAFFLE shares",
+      "payoutAsset": "QDOGE",
+      "supply": 676,
+      "from": 198,
+      "to": 244,
+      "totals": {
+        "QDOGE": "985608"
+      },
+      "recipients": 108,
+      "payouts": 2624,
+      "epochs": [
+        {
+          "epoch": 198,
+          "totals": {
+            "QDOGE": "29744"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "0"
+        },
+        {
+          "epoch": 199,
+          "totals": {
+            "QDOGE": "17576"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "22"
+        },
+        {
+          "epoch": 200,
+          "totals": {
+            "QDOGE": "1352"
+          },
+          "recipients": 66,
+          "payouts": 66,
+          "rate": "2"
+        },
+        {
+          "epoch": 201,
+          "totals": {
+            "QDOGE": "676"
+          },
+          "recipients": 66,
+          "payouts": 66,
+          "rate": "1"
+        },
+        {
+          "epoch": 204,
+          "totals": {
+            "QDOGE": "2704"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "4"
+        },
+        {
+          "epoch": 205,
+          "totals": {
+            "QDOGE": "676"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "1"
+        },
+        {
+          "epoch": 206,
+          "totals": {
+            "QDOGE": "676"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "1"
+        },
+        {
+          "epoch": 207,
+          "totals": {
+            "QDOGE": "676"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "1"
+        },
+        {
+          "epoch": 209,
+          "totals": {
+            "QDOGE": "2704"
+          },
+          "recipients": 59,
+          "payouts": 59,
+          "rate": "4"
+        },
+        {
+          "epoch": 210,
+          "totals": {
+            "QDOGE": "44616"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "66"
+        },
+        {
+          "epoch": 211,
+          "totals": {
+            "QDOGE": "1352"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "2"
+        },
+        {
+          "epoch": 212,
+          "totals": {
+            "QDOGE": "57460"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "85"
+        },
+        {
+          "epoch": 213,
+          "totals": {
+            "QDOGE": "1352"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "2"
+        },
+        {
+          "epoch": 214,
+          "totals": {
+            "QDOGE": "9464"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "14"
+        },
+        {
+          "epoch": 215,
+          "totals": {
+            "QDOGE": "159536"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "236"
+        },
+        {
+          "epoch": 216,
+          "totals": {
+            "QDOGE": "79768"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "118"
+        },
+        {
+          "epoch": 218,
+          "totals": {
+            "QDOGE": "79768"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "118"
+        },
+        {
+          "epoch": 219,
+          "totals": {
+            "QDOGE": "7436"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "11"
+        },
+        {
+          "epoch": 220,
+          "totals": {
+            "QDOGE": "11492"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "17"
+        },
+        {
+          "epoch": 221,
+          "totals": {
+            "QDOGE": "19604"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "29"
+        },
+        {
+          "epoch": 222,
+          "totals": {
+            "QDOGE": "23660"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "35"
+        },
+        {
+          "epoch": 223,
+          "totals": {
+            "QDOGE": "17576"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "26"
+        },
+        {
+          "epoch": 224,
+          "totals": {
+            "QDOGE": "27716"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "41"
+        },
+        {
+          "epoch": 225,
+          "totals": {
+            "QDOGE": "27716"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "41"
+        },
+        {
+          "epoch": 226,
+          "totals": {
+            "QDOGE": "27716"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "41"
+        },
+        {
+          "epoch": 227,
+          "totals": {
+            "QDOGE": "23660"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "35"
+        },
+        {
+          "epoch": 228,
+          "totals": {
+            "QDOGE": "35828"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "53"
+        },
+        {
+          "epoch": 229,
+          "totals": {
+            "QDOGE": "39884"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "59"
+        },
+        {
+          "epoch": 230,
+          "totals": {
+            "QDOGE": "23660"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "35"
+        },
+        {
+          "epoch": 231,
+          "totals": {
+            "QDOGE": "19604"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "29"
+        },
+        {
+          "epoch": 232,
+          "totals": {
+            "QDOGE": "23660"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "35"
+        },
+        {
+          "epoch": 233,
+          "totals": {
+            "QDOGE": "15548"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "23"
+        },
+        {
+          "epoch": 234,
+          "totals": {
+            "QDOGE": "23660"
+          },
+          "recipients": 64,
+          "payouts": 64,
+          "rate": "35"
+        },
+        {
+          "epoch": 235,
+          "totals": {
+            "QDOGE": "15548"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "23"
+        },
+        {
+          "epoch": 236,
+          "totals": {
+            "QDOGE": "15548"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "23"
+        },
+        {
+          "epoch": 237,
+          "totals": {
+            "QDOGE": "15548"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "23"
+        },
+        {
+          "epoch": 238,
+          "totals": {
+            "QDOGE": "19604"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "29"
+        },
+        {
+          "epoch": 239,
+          "totals": {
+            "QDOGE": "9464"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "14"
+        },
+        {
+          "epoch": 240,
+          "totals": {
+            "QDOGE": "9464"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "14"
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "QDOGE": "16224"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "24"
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "QDOGE": "9464"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "14"
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "QDOGE": "9464"
+          },
+          "recipients": 59,
+          "payouts": 59,
+          "rate": "14"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QDOGE": "6760"
+          },
+          "recipients": 58,
+          "payouts": 58,
+          "rate": "10"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-shares-qheart",
+      "name": "QRAFFLE Shareholders \u00b7 QHEART",
+      "holdingAsset": "QRAFFLE shares",
+      "payoutAsset": "QHEART",
+      "supply": 676,
+      "from": 196,
+      "to": 244,
+      "totals": {
+        "QHEART": "3013659"
+      },
+      "recipients": 115,
+      "payouts": 2039,
+      "epochs": [
+        {
+          "epoch": 196,
+          "totals": {
+            "QHEART": "168375"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "133"
+        },
+        {
+          "epoch": 197,
+          "totals": {
+            "QHEART": "179816"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "133"
+        },
+        {
+          "epoch": 198,
+          "totals": {
+            "QHEART": "179816"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "133"
+        },
+        {
+          "epoch": 199,
+          "totals": {
+            "QHEART": "29744"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "44"
+        },
+        {
+          "epoch": 200,
+          "totals": {
+            "QHEART": "59488"
+          },
+          "recipients": 66,
+          "payouts": 66,
+          "rate": "88"
+        },
+        {
+          "epoch": 201,
+          "totals": {
+            "QHEART": "59488"
+          },
+          "recipients": 66,
+          "payouts": 66,
+          "rate": "88"
+        },
+        {
+          "epoch": 202,
+          "totals": {
+            "QHEART": "89908"
+          },
+          "recipients": 67,
+          "payouts": 67,
+          "rate": "133"
+        },
+        {
+          "epoch": 203,
+          "totals": {
+            "QHEART": "89908"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "133"
+        },
+        {
+          "epoch": 204,
+          "totals": {
+            "QHEART": "179816"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "266"
+        },
+        {
+          "epoch": 205,
+          "totals": {
+            "QHEART": "239980"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "355"
+        },
+        {
+          "epoch": 206,
+          "totals": {
+            "QHEART": "359632"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "532"
+        },
+        {
+          "epoch": 207,
+          "totals": {
+            "QHEART": "119652"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "177"
+        },
+        {
+          "epoch": 208,
+          "totals": {
+            "QHEART": "119652"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "177"
+        },
+        {
+          "epoch": 209,
+          "totals": {
+            "QHEART": "59488"
+          },
+          "recipients": 59,
+          "payouts": 59,
+          "rate": "88"
+        },
+        {
+          "epoch": 220,
+          "totals": {
+            "QHEART": "19604"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "29"
+        },
+        {
+          "epoch": 227,
+          "totals": {
+            "QHEART": "39884"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "59"
+        },
+        {
+          "epoch": 228,
+          "totals": {
+            "QHEART": "79768"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "118"
+        },
+        {
+          "epoch": 229,
+          "totals": {
+            "QHEART": "63544"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "94"
+        },
+        {
+          "epoch": 230,
+          "totals": {
+            "QHEART": "63544"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "94"
+        },
+        {
+          "epoch": 231,
+          "totals": {
+            "QHEART": "47996"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "71"
+        },
+        {
+          "epoch": 232,
+          "totals": {
+            "QHEART": "31772"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "47"
+        },
+        {
+          "epoch": 233,
+          "totals": {
+            "QHEART": "31772"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "47"
+        },
+        {
+          "epoch": 234,
+          "totals": {
+            "QHEART": "47996"
+          },
+          "recipients": 64,
+          "payouts": 64,
+          "rate": "71"
+        },
+        {
+          "epoch": 235,
+          "totals": {
+            "QHEART": "47996"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "71"
+        },
+        {
+          "epoch": 236,
+          "totals": {
+            "QHEART": "63544"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "94"
+        },
+        {
+          "epoch": 237,
+          "totals": {
+            "QHEART": "63544"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "94"
+        },
+        {
+          "epoch": 238,
+          "totals": {
+            "QHEART": "79768"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "118"
+        },
+        {
+          "epoch": 239,
+          "totals": {
+            "QHEART": "63544"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "94"
+        },
+        {
+          "epoch": 240,
+          "totals": {
+            "QHEART": "63544"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "94"
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "QHEART": "111540"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "165"
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "QHEART": "63544"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "94"
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "QHEART": "47996"
+          },
+          "recipients": 59,
+          "payouts": 59,
+          "rate": "71"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QHEART": "47996"
+          },
+          "recipients": 58,
+          "payouts": 58,
+          "rate": "71"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-shares-qxmr",
+      "name": "QRAFFLE Shareholders \u00b7 QXMR",
+      "holdingAsset": "QRAFFLE shares",
+      "payoutAsset": "QXMR",
+      "supply": 676,
+      "from": 192,
+      "to": 244,
+      "totals": {
+        "QXMR": "4608424749"
+      },
+      "recipients": 146,
+      "payouts": 2410,
+      "epochs": [
+        {
+          "epoch": 0,
+          "totals": {
+            "QXMR": "40125470"
+          },
+          "recipients": 67,
+          "payouts": 67,
+          "rate": null
+        },
+        {
+          "epoch": 192,
+          "totals": {
+            "QXMR": "2736668"
+          },
+          "recipients": 74,
+          "payouts": 74,
+          "rate": null
+        },
+        {
+          "epoch": 193,
+          "totals": {
+            "QXMR": "24445102"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "1331"
+        },
+        {
+          "epoch": 194,
+          "totals": {
+            "QXMR": "599612"
+          },
+          "recipients": 64,
+          "payouts": 64,
+          "rate": "887"
+        },
+        {
+          "epoch": 195,
+          "totals": {
+            "QXMR": "4422968429"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "443"
+        },
+        {
+          "epoch": 196,
+          "totals": {
+            "QXMR": "4999696"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "0"
+        },
+        {
+          "epoch": 197,
+          "totals": {
+            "QXMR": "20000136"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": null
+        },
+        {
+          "epoch": 198,
+          "totals": {
+            "QXMR": "59488"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "88"
+        },
+        {
+          "epoch": 201,
+          "totals": {
+            "QXMR": "59488"
+          },
+          "recipients": 66,
+          "payouts": 66,
+          "rate": "88"
+        },
+        {
+          "epoch": 202,
+          "totals": {
+            "QXMR": "59488"
+          },
+          "recipients": 67,
+          "payouts": 67,
+          "rate": "88"
+        },
+        {
+          "epoch": 203,
+          "totals": {
+            "QXMR": "299468"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "443"
+        },
+        {
+          "epoch": 204,
+          "totals": {
+            "QXMR": "149396"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "221"
+        },
+        {
+          "epoch": 206,
+          "totals": {
+            "QXMR": "74360"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "110"
+        },
+        {
+          "epoch": 207,
+          "totals": {
+            "QXMR": "149396"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "221"
+        },
+        {
+          "epoch": 209,
+          "totals": {
+            "QXMR": "59488"
+          },
+          "recipients": 59,
+          "payouts": 59,
+          "rate": "88"
+        },
+        {
+          "epoch": 210,
+          "totals": {
+            "QXMR": "2319356"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "3431"
+        },
+        {
+          "epoch": 211,
+          "totals": {
+            "QXMR": "79768"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "118"
+        },
+        {
+          "epoch": 212,
+          "totals": {
+            "QXMR": "25319580"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "473"
+        },
+        {
+          "epoch": 213,
+          "totals": {
+            "QXMR": "79768"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "118"
+        },
+        {
+          "epoch": 214,
+          "totals": {
+            "QXMR": "399516"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "591"
+        },
+        {
+          "epoch": 220,
+          "totals": {
+            "QXMR": "79768"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "118"
+        },
+        {
+          "epoch": 221,
+          "totals": {
+            "QXMR": "39884"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "59"
+        },
+        {
+          "epoch": 222,
+          "totals": {
+            "QXMR": "39884"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "59"
+        },
+        {
+          "epoch": 223,
+          "totals": {
+            "QXMR": "39884"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "59"
+        },
+        {
+          "epoch": 224,
+          "totals": {
+            "QXMR": "39884"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "59"
+        },
+        {
+          "epoch": 225,
+          "totals": {
+            "QXMR": "159536"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "236"
+        },
+        {
+          "epoch": 226,
+          "totals": {
+            "QXMR": "79768"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "118"
+        },
+        {
+          "epoch": 229,
+          "totals": {
+            "QXMR": "47996"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "71"
+        },
+        {
+          "epoch": 234,
+          "totals": {
+            "QXMR": "63544"
+          },
+          "recipients": 64,
+          "payouts": 64,
+          "rate": "94"
+        },
+        {
+          "epoch": 235,
+          "totals": {
+            "QXMR": "31772"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "47"
+        },
+        {
+          "epoch": 236,
+          "totals": {
+            "QXMR": "50032112"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "47"
+        },
+        {
+          "epoch": 237,
+          "totals": {
+            "QXMR": "31772"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "47"
+        },
+        {
+          "epoch": 238,
+          "totals": {
+            "QXMR": "31772"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "47"
+        },
+        {
+          "epoch": 239,
+          "totals": {
+            "QXMR": "12532868"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "47"
+        },
+        {
+          "epoch": 240,
+          "totals": {
+            "QXMR": "31772"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "47"
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "QXMR": "79768"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "118"
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "QXMR": "31772"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "47"
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "QXMR": "15548"
+          },
+          "recipients": 59,
+          "payouts": 59,
+          "rate": "23"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QXMR": "31772"
+          },
+          "recipients": 58,
+          "payouts": 58,
+          "rate": "47"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-shares-borz",
+      "name": "QRAFFLE Shareholders \u00b7 BORZ",
+      "holdingAsset": "QRAFFLE shares",
+      "payoutAsset": "BORZ",
+      "supply": 676,
+      "from": 240,
+      "to": 244,
+      "totals": {
+        "BORZ": "22984"
+      },
+      "recipients": 62,
+      "payouts": 238,
+      "epochs": [
+        {
+          "epoch": 240,
+          "totals": {
+            "BORZ": "1352"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "2"
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "BORZ": "4732"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "7"
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "BORZ": "15548"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "23"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "BORZ": "1352"
+          },
+          "recipients": 58,
+          "payouts": 58,
+          "rate": "2"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-dao-qubic",
+      "name": "QRAFFLE DAO \u00b7 QUBIC",
+      "holdingAsset": "DAO participation",
+      "payoutAsset": "QUBIC",
+      "from": 192,
+      "to": 244,
+      "totals": {
+        "QUBIC": "67235715"
+      },
+      "recipients": 121,
+      "payouts": 5034,
+      "epochs": [
+        {
+          "epoch": 192,
+          "totals": {
+            "QUBIC": "8999996"
+          },
+          "recipients": 38,
+          "payouts": 38,
+          "rate": "236842"
+        },
+        {
+          "epoch": 193,
+          "totals": {
+            "QUBIC": "4738452"
+          },
+          "recipients": 41,
+          "payouts": 41,
+          "rate": "115572"
+        },
+        {
+          "epoch": 194,
+          "totals": {
+            "QUBIC": "2474990"
+          },
+          "recipients": 49,
+          "payouts": 49,
+          "rate": "50510"
+        },
+        {
+          "epoch": 195,
+          "totals": {
+            "QUBIC": "1599972"
+          },
+          "recipients": 51,
+          "payouts": 51,
+          "rate": "31372"
+        },
+        {
+          "epoch": 196,
+          "totals": {
+            "QUBIC": "8374960"
+          },
+          "recipients": 55,
+          "payouts": 55,
+          "rate": "152272"
+        },
+        {
+          "epoch": 197,
+          "totals": {
+            "QUBIC": "2399992"
+          },
+          "recipients": 56,
+          "payouts": 56,
+          "rate": "42857"
+        },
+        {
+          "epoch": 198,
+          "totals": {
+            "QUBIC": "2499948"
+          },
+          "recipients": 59,
+          "payouts": 59,
+          "rate": "42372"
+        },
+        {
+          "epoch": 199,
+          "totals": {
+            "QUBIC": "1499960"
+          },
+          "recipients": 70,
+          "payouts": 70,
+          "rate": "21428"
+        },
+        {
+          "epoch": 200,
+          "totals": {
+            "QUBIC": "999964"
+          },
+          "recipients": 71,
+          "payouts": 71,
+          "rate": "14084"
+        },
+        {
+          "epoch": 201,
+          "totals": {
+            "QUBIC": "1699992"
+          },
+          "recipients": 72,
+          "payouts": 72,
+          "rate": "23611"
+        },
+        {
+          "epoch": 202,
+          "totals": {
+            "QUBIC": "249984"
+          },
+          "recipients": 72,
+          "payouts": 72,
+          "rate": "3472"
+        },
+        {
+          "epoch": 203,
+          "totals": {
+            "QUBIC": "1499980"
+          },
+          "recipients": 74,
+          "payouts": 74,
+          "rate": "20270"
+        },
+        {
+          "epoch": 204,
+          "totals": {
+            "QUBIC": "249964"
+          },
+          "recipients": 76,
+          "payouts": 76,
+          "rate": "3289"
+        },
+        {
+          "epoch": 205,
+          "totals": {
+            "QUBIC": "4999920"
+          },
+          "recipients": 83,
+          "payouts": 83,
+          "rate": "60240"
+        },
+        {
+          "epoch": 206,
+          "totals": {
+            "QUBIC": "49966"
+          },
+          "recipients": 83,
+          "payouts": 83,
+          "rate": "602"
+        },
+        {
+          "epoch": 207,
+          "totals": {
+            "QUBIC": "499968"
+          },
+          "recipients": 84,
+          "payouts": 84,
+          "rate": "5952"
+        },
+        {
+          "epoch": 208,
+          "totals": {
+            "QUBIC": "1499988"
+          },
+          "recipients": 84,
+          "payouts": 84,
+          "rate": "17857"
+        },
+        {
+          "epoch": 209,
+          "totals": {
+            "QUBIC": "1599971"
+          },
+          "recipients": 107,
+          "payouts": 107,
+          "rate": "14953"
+        },
+        {
+          "epoch": 210,
+          "totals": {
+            "QUBIC": "1249974"
+          },
+          "recipients": 107,
+          "payouts": 107,
+          "rate": "11682"
+        },
+        {
+          "epoch": 211,
+          "totals": {
+            "QUBIC": "999915"
+          },
+          "recipients": 107,
+          "payouts": 107,
+          "rate": "9345"
+        },
+        {
+          "epoch": 212,
+          "totals": {
+            "QUBIC": "1799928"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "16666"
+        },
+        {
+          "epoch": 213,
+          "totals": {
+            "QUBIC": "1949901"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "17889"
+        },
+        {
+          "epoch": 214,
+          "totals": {
+            "QUBIC": "399921"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "3669"
+        },
+        {
+          "epoch": 215,
+          "totals": {
+            "QUBIC": "1999932"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "18348"
+        },
+        {
+          "epoch": 216,
+          "totals": {
+            "QUBIC": "2099994"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "19266"
+        },
+        {
+          "epoch": 217,
+          "totals": {
+            "QUBIC": "999966"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "9174"
+        },
+        {
+          "epoch": 218,
+          "totals": {
+            "QUBIC": "199906"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "1834"
+        },
+        {
+          "epoch": 219,
+          "totals": {
+            "QUBIC": "249937"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "2293"
+        },
+        {
+          "epoch": 220,
+          "totals": {
+            "QUBIC": "299968"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "2752"
+        },
+        {
+          "epoch": 221,
+          "totals": {
+            "QUBIC": "249937"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "2293"
+        },
+        {
+          "epoch": 222,
+          "totals": {
+            "QUBIC": "349999"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "3211"
+        },
+        {
+          "epoch": 223,
+          "totals": {
+            "QUBIC": "2399853"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "3669"
+        },
+        {
+          "epoch": 224,
+          "totals": {
+            "QUBIC": "399921"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "3669"
+        },
+        {
+          "epoch": 225,
+          "totals": {
+            "QUBIC": "349999"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "3211"
+        },
+        {
+          "epoch": 226,
+          "totals": {
+            "QUBIC": "299968"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "2752"
+        },
+        {
+          "epoch": 227,
+          "totals": {
+            "QUBIC": "249937"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "2293"
+        },
+        {
+          "epoch": 228,
+          "totals": {
+            "QUBIC": "449952"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "4128"
+        },
+        {
+          "epoch": 229,
+          "totals": {
+            "QUBIC": "549905"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "5045"
+        },
+        {
+          "epoch": 230,
+          "totals": {
+            "QUBIC": "299968"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "2752"
+        },
+        {
+          "epoch": 231,
+          "totals": {
+            "QUBIC": "249937"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "2293"
+        },
+        {
+          "epoch": 232,
+          "totals": {
+            "QUBIC": "299968"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "2752"
+        },
+        {
+          "epoch": 233,
+          "totals": {
+            "QUBIC": "249937"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "2293"
+        },
+        {
+          "epoch": 234,
+          "totals": {
+            "QUBIC": "299970"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "2727"
+        },
+        {
+          "epoch": 235,
+          "totals": {
+            "QUBIC": "249920"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "2272"
+        },
+        {
+          "epoch": 236,
+          "totals": {
+            "QUBIC": "249920"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "2272"
+        },
+        {
+          "epoch": 237,
+          "totals": {
+            "QUBIC": "249920"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "2272"
+        },
+        {
+          "epoch": 238,
+          "totals": {
+            "QUBIC": "249937"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "2293"
+        },
+        {
+          "epoch": 239,
+          "totals": {
+            "QUBIC": "199908"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "1851"
+        },
+        {
+          "epoch": 240,
+          "totals": {
+            "QUBIC": "199906"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "1834"
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "QUBIC": "349920"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "3240"
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "QUBIC": "199908"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "1851"
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "QUBIC": "199908"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "1851"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QUBIC": "199908"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "1851"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-dao-qpx",
+      "name": "QRAFFLE DAO \u00b7 QPX",
+      "holdingAsset": "DAO participation",
+      "payoutAsset": "QPX",
+      "from": 240,
+      "to": 244,
+      "totals": {
+        "QPX": "11673"
+      },
+      "recipients": 109,
+      "payouts": 541,
+      "epochs": [
+        {
+          "epoch": 240,
+          "totals": {
+            "QPX": "981"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "9"
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "QPX": "2916"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "27"
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "QPX": "2916"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "27"
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "QPX": "2916"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "27"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QPX": "1944"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "18"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-dao-bite",
+      "name": "QRAFFLE DAO \u00b7 BITE",
+      "holdingAsset": "DAO participation",
+      "payoutAsset": "BITE",
+      "from": 212,
+      "to": 244,
+      "totals": {
+        "BITE": "99205"
+      },
+      "recipients": 115,
+      "payouts": 2614,
+      "epochs": [
+        {
+          "epoch": 212,
+          "totals": {
+            "BITE": "4968"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "46"
+        },
+        {
+          "epoch": 213,
+          "totals": {
+            "BITE": "1417"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "13"
+        },
+        {
+          "epoch": 223,
+          "totals": {
+            "BITE": "7957"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "73"
+        },
+        {
+          "epoch": 224,
+          "totals": {
+            "BITE": "3706"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "34"
+        },
+        {
+          "epoch": 225,
+          "totals": {
+            "BITE": "3706"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "34"
+        },
+        {
+          "epoch": 226,
+          "totals": {
+            "BITE": "1199"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "11"
+        },
+        {
+          "epoch": 227,
+          "totals": {
+            "BITE": "1199"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "11"
+        },
+        {
+          "epoch": 228,
+          "totals": {
+            "BITE": "1962"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "18"
+        },
+        {
+          "epoch": 229,
+          "totals": {
+            "BITE": "9919"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "91"
+        },
+        {
+          "epoch": 230,
+          "totals": {
+            "BITE": "7957"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "73"
+        },
+        {
+          "epoch": 231,
+          "totals": {
+            "BITE": "3924"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "36"
+        },
+        {
+          "epoch": 232,
+          "totals": {
+            "BITE": "3924"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "36"
+        },
+        {
+          "epoch": 233,
+          "totals": {
+            "BITE": "2943"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "27"
+        },
+        {
+          "epoch": 234,
+          "totals": {
+            "BITE": "3960"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "36"
+        },
+        {
+          "epoch": 235,
+          "totals": {
+            "BITE": "2970"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "27"
+        },
+        {
+          "epoch": 236,
+          "totals": {
+            "BITE": "3960"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "36"
+        },
+        {
+          "epoch": 237,
+          "totals": {
+            "BITE": "4950"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "45"
+        },
+        {
+          "epoch": 238,
+          "totals": {
+            "BITE": "3924"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "36"
+        },
+        {
+          "epoch": 239,
+          "totals": {
+            "BITE": "2916"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "27"
+        },
+        {
+          "epoch": 240,
+          "totals": {
+            "BITE": "3924"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "36"
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "BITE": "6912"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "64"
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "BITE": "3996"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "37"
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "BITE": "3996"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "37"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "BITE": "2916"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "27"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-dao-qdoge",
+      "name": "QRAFFLE DAO \u00b7 QDOGE",
+      "holdingAsset": "DAO participation",
+      "payoutAsset": "QDOGE",
+      "from": 198,
+      "to": 244,
+      "totals": {
+        "QDOGE": "685570"
+      },
+      "recipients": 115,
+      "payouts": 4405,
+      "epochs": [
+        {
+          "epoch": 198,
+          "totals": {
+            "QDOGE": "49973"
+          },
+          "recipients": 59,
+          "payouts": 59,
+          "rate": "0"
+        },
+        {
+          "epoch": 199,
+          "totals": {
+            "QDOGE": "29960"
+          },
+          "recipients": 70,
+          "payouts": 70,
+          "rate": "357"
+        },
+        {
+          "epoch": 200,
+          "totals": {
+            "QDOGE": "2485"
+          },
+          "recipients": 71,
+          "payouts": 71,
+          "rate": "35"
+        },
+        {
+          "epoch": 201,
+          "totals": {
+            "QDOGE": "1944"
+          },
+          "recipients": 72,
+          "payouts": 72,
+          "rate": "27"
+        },
+        {
+          "epoch": 204,
+          "totals": {
+            "QDOGE": "4940"
+          },
+          "recipients": 76,
+          "payouts": 76,
+          "rate": "65"
+        },
+        {
+          "epoch": 205,
+          "totals": {
+            "QDOGE": "1992"
+          },
+          "recipients": 83,
+          "payouts": 83,
+          "rate": "24"
+        },
+        {
+          "epoch": 206,
+          "totals": {
+            "QDOGE": "1992"
+          },
+          "recipients": 83,
+          "payouts": 83,
+          "rate": "24"
+        },
+        {
+          "epoch": 207,
+          "totals": {
+            "QDOGE": "1932"
+          },
+          "recipients": 84,
+          "payouts": 84,
+          "rate": "23"
+        },
+        {
+          "epoch": 209,
+          "totals": {
+            "QDOGE": "4922"
+          },
+          "recipients": 107,
+          "payouts": 107,
+          "rate": "46"
+        },
+        {
+          "epoch": 210,
+          "totals": {
+            "QDOGE": "27927"
+          },
+          "recipients": 107,
+          "payouts": 107,
+          "rate": "261"
+        },
+        {
+          "epoch": 211,
+          "totals": {
+            "QDOGE": "963"
+          },
+          "recipients": 107,
+          "payouts": 107,
+          "rate": "9"
+        },
+        {
+          "epoch": 212,
+          "totals": {
+            "QDOGE": "36180"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "335"
+        },
+        {
+          "epoch": 213,
+          "totals": {
+            "QDOGE": "981"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "9"
+        },
+        {
+          "epoch": 214,
+          "totals": {
+            "QDOGE": "5995"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "55"
+        },
+        {
+          "epoch": 215,
+          "totals": {
+            "QDOGE": "99953"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "917"
+        },
+        {
+          "epoch": 216,
+          "totals": {
+            "QDOGE": "49922"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "458"
+        },
+        {
+          "epoch": 218,
+          "totals": {
+            "QDOGE": "49922"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "458"
+        },
+        {
+          "epoch": 219,
+          "totals": {
+            "QDOGE": "4905"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "45"
+        },
+        {
+          "epoch": 220,
+          "totals": {
+            "QDOGE": "7412"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "68"
+        },
+        {
+          "epoch": 221,
+          "totals": {
+            "QDOGE": "12426"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "114"
+        },
+        {
+          "epoch": 222,
+          "totals": {
+            "QDOGE": "14933"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "137"
+        },
+        {
+          "epoch": 223,
+          "totals": {
+            "QDOGE": "11227"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "103"
+        },
+        {
+          "epoch": 224,
+          "totals": {
+            "QDOGE": "17440"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "160"
+        },
+        {
+          "epoch": 225,
+          "totals": {
+            "QDOGE": "17440"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "160"
+        },
+        {
+          "epoch": 226,
+          "totals": {
+            "QDOGE": "17440"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "160"
+        },
+        {
+          "epoch": 227,
+          "totals": {
+            "QDOGE": "14933"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "137"
+        },
+        {
+          "epoch": 228,
+          "totals": {
+            "QDOGE": "22454"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "206"
+        },
+        {
+          "epoch": 229,
+          "totals": {
+            "QDOGE": "24961"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "229"
+        },
+        {
+          "epoch": 230,
+          "totals": {
+            "QDOGE": "14933"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "137"
+        },
+        {
+          "epoch": 231,
+          "totals": {
+            "QDOGE": "12426"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "114"
+        },
+        {
+          "epoch": 232,
+          "totals": {
+            "QDOGE": "14933"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "137"
+        },
+        {
+          "epoch": 233,
+          "totals": {
+            "QDOGE": "9919"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "91"
+        },
+        {
+          "epoch": 234,
+          "totals": {
+            "QDOGE": "14960"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "136"
+        },
+        {
+          "epoch": 235,
+          "totals": {
+            "QDOGE": "9900"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "90"
+        },
+        {
+          "epoch": 236,
+          "totals": {
+            "QDOGE": "9900"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "90"
+        },
+        {
+          "epoch": 237,
+          "totals": {
+            "QDOGE": "9900"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "90"
+        },
+        {
+          "epoch": 238,
+          "totals": {
+            "QDOGE": "12426"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "114"
+        },
+        {
+          "epoch": 239,
+          "totals": {
+            "QDOGE": "5940"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "55"
+        },
+        {
+          "epoch": 240,
+          "totals": {
+            "QDOGE": "5995"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "55"
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "QDOGE": "10476"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "97"
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "QDOGE": "5940"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "55"
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "QDOGE": "5940"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "55"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QDOGE": "4428"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "41"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-dao-qheart",
+      "name": "QRAFFLE DAO \u00b7 QHEART",
+      "holdingAsset": "DAO participation",
+      "payoutAsset": "QHEART",
+      "from": 196,
+      "to": 244,
+      "totals": {
+        "QHEART": "3982762"
+      },
+      "recipients": 119,
+      "payouts": 3116,
+      "epochs": [
+        {
+          "epoch": 196,
+          "totals": {
+            "QHEART": "357143"
+          },
+          "recipients": 55,
+          "payouts": 55,
+          "rate": "2727"
+        },
+        {
+          "epoch": 197,
+          "totals": {
+            "QHEART": "299936"
+          },
+          "recipients": 56,
+          "payouts": 56,
+          "rate": "2678"
+        },
+        {
+          "epoch": 198,
+          "totals": {
+            "QHEART": "299956"
+          },
+          "recipients": 59,
+          "payouts": 59,
+          "rate": "2542"
+        },
+        {
+          "epoch": 199,
+          "totals": {
+            "QHEART": "49980"
+          },
+          "recipients": 70,
+          "payouts": 70,
+          "rate": "714"
+        },
+        {
+          "epoch": 200,
+          "totals": {
+            "QHEART": "99968"
+          },
+          "recipients": 71,
+          "payouts": 71,
+          "rate": "1408"
+        },
+        {
+          "epoch": 201,
+          "totals": {
+            "QHEART": "99936"
+          },
+          "recipients": 72,
+          "payouts": 72,
+          "rate": "1388"
+        },
+        {
+          "epoch": 202,
+          "totals": {
+            "QHEART": "149976"
+          },
+          "recipients": 72,
+          "payouts": 72,
+          "rate": "2083"
+        },
+        {
+          "epoch": 203,
+          "totals": {
+            "QHEART": "149998"
+          },
+          "recipients": 74,
+          "payouts": 74,
+          "rate": "2027"
+        },
+        {
+          "epoch": 204,
+          "totals": {
+            "QHEART": "299972"
+          },
+          "recipients": 76,
+          "payouts": 76,
+          "rate": "3947"
+        },
+        {
+          "epoch": 205,
+          "totals": {
+            "QHEART": "399977"
+          },
+          "recipients": 83,
+          "payouts": 83,
+          "rate": "4819"
+        },
+        {
+          "epoch": 206,
+          "totals": {
+            "QHEART": "599924"
+          },
+          "recipients": 83,
+          "payouts": 83,
+          "rate": "7228"
+        },
+        {
+          "epoch": 207,
+          "totals": {
+            "QHEART": "199920"
+          },
+          "recipients": 84,
+          "payouts": 84,
+          "rate": "2380"
+        },
+        {
+          "epoch": 208,
+          "totals": {
+            "QHEART": "199920"
+          },
+          "recipients": 84,
+          "payouts": 84,
+          "rate": "2380"
+        },
+        {
+          "epoch": 209,
+          "totals": {
+            "QHEART": "99938"
+          },
+          "recipients": 107,
+          "payouts": 107,
+          "rate": "934"
+        },
+        {
+          "epoch": 220,
+          "totals": {
+            "QHEART": "12426"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "114"
+        },
+        {
+          "epoch": 227,
+          "totals": {
+            "QHEART": "24961"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "229"
+        },
+        {
+          "epoch": 228,
+          "totals": {
+            "QHEART": "49922"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "458"
+        },
+        {
+          "epoch": 229,
+          "totals": {
+            "QHEART": "39894"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "366"
+        },
+        {
+          "epoch": 230,
+          "totals": {
+            "QHEART": "39894"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "366"
+        },
+        {
+          "epoch": 231,
+          "totals": {
+            "QHEART": "29975"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "275"
+        },
+        {
+          "epoch": 232,
+          "totals": {
+            "QHEART": "19947"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "183"
+        },
+        {
+          "epoch": 233,
+          "totals": {
+            "QHEART": "19947"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "183"
+        },
+        {
+          "epoch": 234,
+          "totals": {
+            "QHEART": "29920"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "272"
+        },
+        {
+          "epoch": 235,
+          "totals": {
+            "QHEART": "29920"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "272"
+        },
+        {
+          "epoch": 236,
+          "totals": {
+            "QHEART": "39930"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "363"
+        },
+        {
+          "epoch": 237,
+          "totals": {
+            "QHEART": "39930"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "363"
+        },
+        {
+          "epoch": 238,
+          "totals": {
+            "QHEART": "49922"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "458"
+        },
+        {
+          "epoch": 239,
+          "totals": {
+            "QHEART": "39960"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "370"
+        },
+        {
+          "epoch": 240,
+          "totals": {
+            "QHEART": "39894"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "366"
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "QHEART": "69984"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "648"
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "QHEART": "39960"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "370"
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "QHEART": "29916"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "277"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QHEART": "29916"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "277"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-dao-qxmr",
+      "name": "QRAFFLE DAO \u00b7 QXMR",
+      "holdingAsset": "DAO participation",
+      "payoutAsset": "QXMR",
+      "from": 193,
+      "to": 244,
+      "totals": {
+        "QXMR": "7113211"
+      },
+      "recipients": 120,
+      "payouts": 3378,
+      "epochs": [
+        {
+          "epoch": 193,
+          "totals": {
+            "QXMR": "1499985"
+          },
+          "recipients": 41,
+          "payouts": 41,
+          "rate": "36585"
+        },
+        {
+          "epoch": 194,
+          "totals": {
+            "QXMR": "999992"
+          },
+          "recipients": 49,
+          "payouts": 49,
+          "rate": "20408"
+        },
+        {
+          "epoch": 195,
+          "totals": {
+            "QXMR": "499953"
+          },
+          "recipients": 51,
+          "payouts": 51,
+          "rate": "9803"
+        },
+        {
+          "epoch": 198,
+          "totals": {
+            "QXMR": "99946"
+          },
+          "recipients": 59,
+          "payouts": 59,
+          "rate": "1694"
+        },
+        {
+          "epoch": 201,
+          "totals": {
+            "QXMR": "99936"
+          },
+          "recipients": 72,
+          "payouts": 72,
+          "rate": "1388"
+        },
+        {
+          "epoch": 202,
+          "totals": {
+            "QXMR": "99936"
+          },
+          "recipients": 72,
+          "payouts": 72,
+          "rate": "1388"
+        },
+        {
+          "epoch": 203,
+          "totals": {
+            "QXMR": "499944"
+          },
+          "recipients": 74,
+          "payouts": 74,
+          "rate": "6756"
+        },
+        {
+          "epoch": 204,
+          "totals": {
+            "QXMR": "249964"
+          },
+          "recipients": 76,
+          "payouts": 76,
+          "rate": "3289"
+        },
+        {
+          "epoch": 206,
+          "totals": {
+            "QXMR": "124998"
+          },
+          "recipients": 83,
+          "payouts": 83,
+          "rate": "1506"
+        },
+        {
+          "epoch": 207,
+          "totals": {
+            "QXMR": "249984"
+          },
+          "recipients": 84,
+          "payouts": 84,
+          "rate": "2976"
+        },
+        {
+          "epoch": 209,
+          "totals": {
+            "QXMR": "99938"
+          },
+          "recipients": 107,
+          "payouts": 107,
+          "rate": "934"
+        },
+        {
+          "epoch": 210,
+          "totals": {
+            "QXMR": "1449957"
+          },
+          "recipients": 107,
+          "payouts": 107,
+          "rate": "13551"
+        },
+        {
+          "epoch": 211,
+          "totals": {
+            "QXMR": "49969"
+          },
+          "recipients": 107,
+          "payouts": 107,
+          "rate": "467"
+        },
+        {
+          "epoch": 212,
+          "totals": {
+            "QXMR": "199908"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "1851"
+        },
+        {
+          "epoch": 213,
+          "totals": {
+            "QXMR": "49922"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "458"
+        },
+        {
+          "epoch": 214,
+          "totals": {
+            "QXMR": "249937"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "2293"
+        },
+        {
+          "epoch": 220,
+          "totals": {
+            "QXMR": "49922"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "458"
+        },
+        {
+          "epoch": 221,
+          "totals": {
+            "QXMR": "24961"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "229"
+        },
+        {
+          "epoch": 222,
+          "totals": {
+            "QXMR": "24961"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "229"
+        },
+        {
+          "epoch": 223,
+          "totals": {
+            "QXMR": "24961"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "229"
+        },
+        {
+          "epoch": 224,
+          "totals": {
+            "QXMR": "24961"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "229"
+        },
+        {
+          "epoch": 225,
+          "totals": {
+            "QXMR": "99953"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "917"
+        },
+        {
+          "epoch": 226,
+          "totals": {
+            "QXMR": "49922"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "458"
+        },
+        {
+          "epoch": 229,
+          "totals": {
+            "QXMR": "29975"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "275"
+        },
+        {
+          "epoch": 234,
+          "totals": {
+            "QXMR": "39930"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "363"
+        },
+        {
+          "epoch": 235,
+          "totals": {
+            "QXMR": "19910"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "181"
+        },
+        {
+          "epoch": 236,
+          "totals": {
+            "QXMR": "19910"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "181"
+        },
+        {
+          "epoch": 237,
+          "totals": {
+            "QXMR": "19910"
+          },
+          "recipients": 110,
+          "payouts": 110,
+          "rate": "181"
+        },
+        {
+          "epoch": 238,
+          "totals": {
+            "QXMR": "19947"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "183"
+        },
+        {
+          "epoch": 239,
+          "totals": {
+            "QXMR": "19980"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "185"
+        },
+        {
+          "epoch": 240,
+          "totals": {
+            "QXMR": "19947"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "183"
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "QXMR": "49896"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "462"
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "QXMR": "19980"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "185"
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "QXMR": "9936"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "92"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "QXMR": "19980"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "185"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-dao-borz",
+      "name": "QRAFFLE DAO \u00b7 BORZ",
+      "holdingAsset": "DAO participation",
+      "payoutAsset": "BORZ",
+      "from": 240,
+      "to": 244,
+      "totals": {
+        "BORZ": "14805"
+      },
+      "recipients": 109,
+      "payouts": 433,
+      "epochs": [
+        {
+          "epoch": 240,
+          "totals": {
+            "BORZ": "981"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "9"
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "BORZ": "2916"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "27"
+        },
+        {
+          "epoch": 242,
+          "totals": {
+            "BORZ": "9936"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "92"
+        },
+        {
+          "epoch": 244,
+          "totals": {
+            "BORZ": "972"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "9"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-shares-spig",
+      "name": "QRAFFLE Shareholders \u00b7 SPIG",
+      "holdingAsset": "QRAFFLE shares",
+      "payoutAsset": "SPIG",
+      "supply": 676,
+      "from": 240,
+      "to": 243,
+      "totals": {
+        "SPIG": "8788"
+      },
+      "recipients": 63,
+      "payouts": 179,
+      "epochs": [
+        {
+          "epoch": 240,
+          "totals": {
+            "SPIG": "1352"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "2"
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "SPIG": "6084"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "9"
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "SPIG": "1352"
+          },
+          "recipients": 59,
+          "payouts": 59,
+          "rate": "2"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-dao-spig",
+      "name": "QRAFFLE DAO \u00b7 SPIG",
+      "holdingAsset": "DAO participation",
+      "payoutAsset": "SPIG",
+      "from": 240,
+      "to": 243,
+      "totals": {
+        "SPIG": "5949"
+      },
+      "recipients": 109,
+      "payouts": 325,
+      "epochs": [
+        {
+          "epoch": 240,
+          "totals": {
+            "SPIG": "981"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "9"
+        },
+        {
+          "epoch": 241,
+          "totals": {
+            "SPIG": "3996"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "37"
+        },
+        {
+          "epoch": 243,
+          "totals": {
+            "SPIG": "972"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "9"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-shares-garth",
+      "name": "QRAFFLE Shareholders \u00b7 GARTH",
+      "holdingAsset": "QRAFFLE shares",
+      "payoutAsset": "GARTH",
+      "supply": 676,
+      "from": 193,
+      "to": 233,
+      "totals": {
+        "GARTH": "942169"
+      },
+      "recipients": 103,
+      "payouts": 463,
+      "epochs": [
+        {
+          "epoch": 0,
+          "totals": {
+            "GARTH": "281694"
+          },
+          "recipients": 38,
+          "payouts": 38,
+          "rate": null
+        },
+        {
+          "epoch": 193,
+          "totals": {
+            "GARTH": "250971"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "399"
+        },
+        {
+          "epoch": 194,
+          "totals": {
+            "GARTH": "17576"
+          },
+          "recipients": 64,
+          "payouts": 64,
+          "rate": "26"
+        },
+        {
+          "epoch": 195,
+          "totals": {
+            "GARTH": "367592"
+          },
+          "recipients": 55,
+          "payouts": 55,
+          "rate": "35"
+        },
+        {
+          "epoch": 230,
+          "totals": {
+            "GARTH": "6084"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "9"
+        },
+        {
+          "epoch": 231,
+          "totals": {
+            "GARTH": "3380"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "5"
+        },
+        {
+          "epoch": 232,
+          "totals": {
+            "GARTH": "7436"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "11"
+        },
+        {
+          "epoch": 233,
+          "totals": {
+            "GARTH": "7436"
+          },
+          "recipients": 62,
+          "payouts": 62,
+          "rate": "11"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-dao-garth",
+      "name": "QRAFFLE DAO \u00b7 GARTH",
+      "holdingAsset": "DAO participation",
+      "payoutAsset": "GARTH",
+      "from": 193,
+      "to": 233,
+      "totals": {
+        "GARTH": "500015"
+      },
+      "recipients": 114,
+      "payouts": 531,
+      "epochs": [
+        {
+          "epoch": 193,
+          "totals": {
+            "GARTH": "449975"
+          },
+          "recipients": 41,
+          "payouts": 41,
+          "rate": "10975"
+        },
+        {
+          "epoch": 194,
+          "totals": {
+            "GARTH": "29988"
+          },
+          "recipients": 49,
+          "payouts": 49,
+          "rate": "612"
+        },
+        {
+          "epoch": 195,
+          "totals": {
+            "GARTH": "3920"
+          },
+          "recipients": 5,
+          "payouts": 5,
+          "rate": "784"
+        },
+        {
+          "epoch": 230,
+          "totals": {
+            "GARTH": "3924"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "36"
+        },
+        {
+          "epoch": 231,
+          "totals": {
+            "GARTH": "2398"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "22"
+        },
+        {
+          "epoch": 232,
+          "totals": {
+            "GARTH": "4905"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "45"
+        },
+        {
+          "epoch": 233,
+          "totals": {
+            "GARTH": "4905"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "45"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-shares-statsy",
+      "name": "QRAFFLE Shareholders \u00b7 STATSY",
+      "holdingAsset": "QRAFFLE shares",
+      "payoutAsset": "STATSY",
+      "supply": 676,
+      "from": 200,
+      "to": 228,
+      "totals": {
+        "STATSY": "368420"
+      },
+      "recipients": 85,
+      "payouts": 310,
+      "epochs": [
+        {
+          "epoch": 200,
+          "totals": {
+            "STATSY": "29744"
+          },
+          "recipients": 66,
+          "payouts": 66,
+          "rate": "44"
+        },
+        {
+          "epoch": 204,
+          "totals": {
+            "STATSY": "59488"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "88"
+        },
+        {
+          "epoch": 210,
+          "totals": {
+            "STATSY": "219700"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "325"
+        },
+        {
+          "epoch": 227,
+          "totals": {
+            "STATSY": "39884"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "59"
+        },
+        {
+          "epoch": 228,
+          "totals": {
+            "STATSY": "19604"
+          },
+          "recipients": 61,
+          "payouts": 61,
+          "rate": "29"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-dao-statsy",
+      "name": "QRAFFLE DAO \u00b7 STATSY",
+      "holdingAsset": "DAO participation",
+      "payoutAsset": "STATSY",
+      "from": 200,
+      "to": 228,
+      "totals": {
+        "STATSY": "324806"
+      },
+      "recipients": 109,
+      "payouts": 472,
+      "epochs": [
+        {
+          "epoch": 200,
+          "totals": {
+            "STATSY": "49984"
+          },
+          "recipients": 71,
+          "payouts": 71,
+          "rate": "704"
+        },
+        {
+          "epoch": 204,
+          "totals": {
+            "STATSY": "99940"
+          },
+          "recipients": 76,
+          "payouts": 76,
+          "rate": "1315"
+        },
+        {
+          "epoch": 210,
+          "totals": {
+            "STATSY": "137495"
+          },
+          "recipients": 107,
+          "payouts": 107,
+          "rate": "1285"
+        },
+        {
+          "epoch": 227,
+          "totals": {
+            "STATSY": "24961"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "229"
+        },
+        {
+          "epoch": 228,
+          "totals": {
+            "STATSY": "12426"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "114"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-shares-coded",
+      "name": "QRAFFLE Shareholders \u00b7 CODED",
+      "holdingAsset": "QRAFFLE shares",
+      "payoutAsset": "CODED",
+      "supply": 676,
+      "from": 197,
+      "to": 213,
+      "totals": {
+        "CODED": "1084304"
+      },
+      "recipients": 89,
+      "payouts": 249,
+      "epochs": [
+        {
+          "epoch": 197,
+          "totals": {
+            "CODED": "1049828"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "1553"
+        },
+        {
+          "epoch": 201,
+          "totals": {
+            "CODED": "29744"
+          },
+          "recipients": 66,
+          "payouts": 66,
+          "rate": "44"
+        },
+        {
+          "epoch": 212,
+          "totals": {
+            "CODED": "1352"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "2"
+        },
+        {
+          "epoch": 213,
+          "totals": {
+            "CODED": "3380"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "5"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-dao-coded",
+      "name": "QRAFFLE DAO \u00b7 CODED",
+      "holdingAsset": "DAO participation",
+      "payoutAsset": "CODED",
+      "from": 197,
+      "to": 213,
+      "totals": {
+        "CODED": "1803554"
+      },
+      "recipients": 109,
+      "payouts": 345,
+      "epochs": [
+        {
+          "epoch": 197,
+          "totals": {
+            "CODED": "1750000"
+          },
+          "recipients": 56,
+          "payouts": 56,
+          "rate": "31250"
+        },
+        {
+          "epoch": 201,
+          "totals": {
+            "CODED": "49968"
+          },
+          "recipients": 72,
+          "payouts": 72,
+          "rate": "694"
+        },
+        {
+          "epoch": 212,
+          "totals": {
+            "CODED": "1188"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "11"
+        },
+        {
+          "epoch": 213,
+          "totals": {
+            "CODED": "2398"
+          },
+          "recipients": 109,
+          "payouts": 109,
+          "rate": "22"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-shares-qfof",
+      "name": "QRAFFLE Shareholders \u00b7 QFOF",
+      "holdingAsset": "QRAFFLE shares",
+      "payoutAsset": "QFOF",
+      "supply": 676,
+      "from": 204,
+      "to": 210,
+      "totals": {
+        "QFOF": "210912"
+      },
+      "recipients": 72,
+      "payouts": 123,
+      "epochs": [
+        {
+          "epoch": 204,
+          "totals": {
+            "QFOF": "11492"
+          },
+          "recipients": 63,
+          "payouts": 63,
+          "rate": "17"
+        },
+        {
+          "epoch": 210,
+          "totals": {
+            "QFOF": "199420"
+          },
+          "recipients": 60,
+          "payouts": 60,
+          "rate": "295"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-dao-qfof",
+      "name": "QRAFFLE DAO \u00b7 QFOF",
+      "holdingAsset": "DAO participation",
+      "payoutAsset": "QFOF",
+      "from": 204,
+      "to": 210,
+      "totals": {
+        "QFOF": "144964"
+      },
+      "recipients": 107,
+      "payouts": 183,
+      "epochs": [
+        {
+          "epoch": 204,
+          "totals": {
+            "QFOF": "19988"
+          },
+          "recipients": 76,
+          "payouts": 76,
+          "rate": "263"
+        },
+        {
+          "epoch": 210,
+          "totals": {
+            "QFOF": "124976"
+          },
+          "recipients": 107,
+          "payouts": 107,
+          "rate": "1168"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-shares-satoshi",
+      "name": "QRAFFLE Shareholders \u00b7 SATOSHI",
+      "holdingAsset": "QRAFFLE shares",
+      "payoutAsset": "SATOSHI",
+      "supply": 676,
+      "from": 195,
+      "to": 195,
+      "totals": {
+        "SATOSHI": "140354"
+      },
+      "recipients": 51,
+      "payouts": 51,
+      "epochs": [
+        {
+          "epoch": 195,
+          "totals": {
+            "SATOSHI": "140354"
+          },
+          "recipients": 51,
+          "payouts": 51,
+          "rate": "177"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-shares-qmine",
+      "name": "QRAFFLE Shareholders \u00b7 QMINE",
+      "holdingAsset": "QRAFFLE shares",
+      "payoutAsset": "QMINE",
+      "supply": 676,
+      "from": 195,
+      "to": 195,
+      "totals": {
+        "QMINE": "1300"
+      },
+      "recipients": 51,
+      "payouts": 51,
+      "epochs": [
+        {
+          "epoch": 195,
+          "totals": {
+            "QMINE": "1300"
+          },
+          "recipients": 51,
+          "payouts": 51,
+          "rate": "0"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-dao-satoshi",
+      "name": "QRAFFLE DAO \u00b7 SATOSHI",
+      "holdingAsset": "DAO participation",
+      "payoutAsset": "SATOSHI",
+      "from": 195,
+      "to": 195,
+      "totals": {
+        "SATOSHI": "199971"
+      },
+      "recipients": 51,
+      "payouts": 51,
+      "epochs": [
+        {
+          "epoch": 195,
+          "totals": {
+            "SATOSHI": "199971"
+          },
+          "recipients": 51,
+          "payouts": 51,
+          "rate": "3921"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-dao-qmine",
+      "name": "QRAFFLE DAO \u00b7 QMINE",
+      "holdingAsset": "DAO participation",
+      "payoutAsset": "QMINE",
+      "from": 195,
+      "to": 195,
+      "totals": {
+        "QMINE": "102"
+      },
+      "recipients": 51,
+      "payouts": 51,
+      "epochs": [
+        {
+          "epoch": 195,
+          "totals": {
+            "QMINE": "102"
+          },
+          "recipients": 51,
+          "payouts": 51,
+          "rate": "2"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-shares-cfb",
+      "name": "QRAFFLE Shareholders \u00b7 CFB",
+      "holdingAsset": "QRAFFLE shares",
+      "payoutAsset": "CFB",
+      "supply": 676,
+      "from": 194,
+      "to": 194,
+      "totals": {
+        "CFB": "329888"
+      },
+      "recipients": 64,
+      "payouts": 64,
+      "epochs": [
+        {
+          "epoch": 194,
+          "totals": {
+            "CFB": "329888"
+          },
+          "recipients": 64,
+          "payouts": 64,
+          "rate": "488"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-dao-cfb",
+      "name": "QRAFFLE DAO \u00b7 CFB",
+      "holdingAsset": "DAO participation",
+      "payoutAsset": "CFB",
+      "from": 194,
+      "to": 194,
+      "totals": {
+        "CFB": "549976"
+      },
+      "recipients": 49,
+      "payouts": 49,
+      "epochs": [
+        {
+          "epoch": 194,
+          "totals": {
+            "CFB": "549976"
+          },
+          "recipients": 49,
+          "payouts": 49,
+          "rate": "11224"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-dao-qcap",
+      "name": "QRAFFLE DAO \u00b7 QCAP",
+      "holdingAsset": "DAO participation",
+      "payoutAsset": "QCAP",
+      "from": 193,
+      "to": 193,
+      "totals": {
+        "QCAP": "41"
+      },
+      "recipients": 41,
+      "payouts": 41,
+      "epochs": [
+        {
+          "epoch": 193,
+          "totals": {
+            "QCAP": "41"
+          },
+          "recipients": 41,
+          "payouts": 41,
+          "rate": "1"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-shares-holi",
+      "name": "QRAFFLE Shareholders \u00b7 HOLI",
+      "holdingAsset": "QRAFFLE shares",
+      "payoutAsset": "HOLI",
+      "supply": 676,
+      "from": 244,
+      "to": 244,
+      "totals": {
+        "HOLI": "1352"
+      },
+      "recipients": 58,
+      "payouts": 58,
+      "epochs": [
+        {
+          "epoch": 244,
+          "totals": {
+            "HOLI": "1352"
+          },
+          "recipients": 58,
+          "payouts": 58,
+          "rate": "2"
+        }
+      ]
+    },
+    {
+      "id": "qraffle-dao-holi",
+      "name": "QRAFFLE DAO \u00b7 HOLI",
+      "holdingAsset": "DAO participation",
+      "payoutAsset": "HOLI",
+      "from": 244,
+      "to": 244,
+      "totals": {
+        "HOLI": "972"
+      },
+      "recipients": 108,
+      "payouts": 108,
+      "epochs": [
+        {
+          "epoch": 244,
+          "totals": {
+            "HOLI": "972"
+          },
+          "recipients": 108,
+          "payouts": 108,
+          "rate": "9"
+        }
+      ]
+    }
+  ],
+  "epochs": [
+    {
+      "epoch": 0,
+      "totals": {
+        "GARTH": "281694",
+        "QXMR": "40125470"
+      },
+      "recipients": 67,
+      "payouts": 105
+    },
+    {
+      "epoch": 192,
+      "totals": {
+        "QUBIC": "14399884",
+        "QXMR": "2736668"
+      },
+      "recipients": 98,
+      "payouts": 173
+    },
+    {
+      "epoch": 193,
+      "totals": {
+        "GARTH": "700946",
+        "QCAP": "41",
+        "QUBIC": "7581032",
+        "QXMR": "25945087"
+      },
+      "recipients": 101,
+      "payouts": 352
+    },
+    {
+      "epoch": 194,
+      "totals": {
+        "CFB": "879864",
+        "GARTH": "47564",
+        "QUBIC": "3959486",
+        "QXMR": "1599604"
+      },
+      "recipients": 105,
+      "payouts": 455
+    },
+    {
+      "epoch": 195,
+      "totals": {
+        "GARTH": "371512",
+        "QMINE": "1402",
+        "QUBIC": "52559556",
+        "QXMR": "4423468382",
+        "SATOSHI": "340325"
+      },
+      "recipients": 103,
+      "payouts": 491
+    },
+    {
+      "epoch": 196,
+      "totals": {
+        "QHEART": "525518",
+        "QUBIC": "13399668",
+        "QXMR": "4999696"
+      },
+      "recipients": 105,
+      "payouts": 296
+    },
+    {
+      "epoch": 197,
+      "totals": {
+        "CODED": "2799828",
+        "QHEART": "479752",
+        "QUBIC": "3839872",
+        "QXMR": "20000136"
+      },
+      "recipients": 106,
+      "payouts": 420
+    },
+    {
+      "epoch": 198,
+      "totals": {
+        "QDOGE": "79717",
+        "QHEART": "479772",
+        "QUBIC": "10632842",
+        "QXMR": "159434"
+      },
+      "recipients": 190,
+      "payouts": 576
+    },
+    {
+      "epoch": 199,
+      "totals": {
+        "QDOGE": "47536",
+        "QHEART": "79724",
+        "QUBIC": "10830502"
+      },
+      "recipients": 209,
+      "payouts": 503
+    },
+    {
+      "epoch": 200,
+      "totals": {
+        "QDOGE": "3837",
+        "QHEART": "159456",
+        "QUBIC": "19272176",
+        "STATSY": "79728"
+      },
+      "recipients": 220,
+      "payouts": 659
+    },
+    {
+      "epoch": 201,
+      "totals": {
+        "CODED": "79712",
+        "QDOGE": "8079388",
+        "QHEART": "159424",
+        "QUBIC": "221623720",
+        "QXMR": "159424"
+      },
+      "recipients": 266,
+      "payouts": 1097
+    },
+    {
+      "epoch": 202,
+      "totals": {
+        "QDOGE": "8076768",
+        "QHEART": "239884",
+        "QUBIC": "258386244",
+        "QXMR": "159424"
+      },
+      "recipients": 258,
+      "payouts": 816
+    },
+    {
+      "epoch": 203,
+      "totals": {
+        "QDOGE": "8076768",
+        "QHEART": "239906",
+        "QUBIC": "215266104",
+        "QXMR": "799412"
+      },
+      "recipients": 263,
+      "payouts": 795
+    },
+    {
+      "epoch": 204,
+      "totals": {
+        "QDOGE": "8012298",
+        "QFOF": "31480",
+        "QHEART": "479788",
+        "QUBIC": "271628592",
+        "QXMR": "399360",
+        "STATSY": "159428"
+      },
+      "recipients": 262,
+      "payouts": 1225
+    },
+    {
+      "epoch": 205,
+      "totals": {
+        "QDOGE": "8079436",
+        "QHEART": "639957",
+        "QUBIC": "223034184"
+      },
+      "recipients": 270,
+      "payouts": 829
+    },
+    {
+      "epoch": 206,
+      "totals": {
+        "QDOGE": "8079436",
+        "QHEART": "959556",
+        "QUBIC": "227983802",
+        "QXMR": "199358"
+      },
+      "recipients": 277,
+      "payouts": 982
+    },
+    {
+      "epoch": 207,
+      "totals": {
+        "QDOGE": "8079376",
+        "QHEART": "319572",
+        "QUBIC": "212410680",
+        "QXMR": "399380"
+      },
+      "recipients": 293,
+      "payouts": 1006
+    },
+    {
+      "epoch": 208,
+      "totals": {
+        "QDOGE": "8076768",
+        "QHEART": "319572",
+        "QUBIC": "226104497"
+      },
+      "recipients": 303,
+      "payouts": 725
+    },
+    {
+      "epoch": 209,
+      "totals": {
+        "QDOGE": "8084394",
+        "QHEART": "159426",
+        "QUBIC": "215262580",
+        "QXMR": "159426"
+      },
+      "recipients": 329,
+      "payouts": 1134
+    },
+    {
+      "epoch": 210,
+      "totals": {
+        "QDOGE": "8149311",
+        "QFOF": "324396",
+        "QUBIC": "208886332",
+        "QXMR": "3769313",
+        "STATSY": "357195"
+      },
+      "recipients": 329,
+      "payouts": 1268
+    },
+    {
+      "epoch": 211,
+      "totals": {
+        "QDOGE": "8079083",
+        "QUBIC": "235013157",
+        "QXMR": "129737"
+      },
+      "recipients": 325,
+      "payouts": 957
+    },
+    {
+      "epoch": 212,
+      "totals": {
+        "BITE": "12404",
+        "CODED": "2540",
+        "QDOGE": "8170408",
+        "QUBIC": "216511518",
+        "QXMR": "25519488"
+      },
+      "recipients": 336,
+      "payouts": 1311
+    },
+    {
+      "epoch": 213,
+      "totals": {
+        "BITE": "3445",
+        "CODED": "5778",
+        "QDOGE": "11588649",
+        "QUBIC": "211369446",
+        "QXMR": "129690"
+      },
+      "recipients": 336,
+      "payouts": 1390
+    },
+    {
+      "epoch": 214,
+      "totals": {
+        "QDOGE": "7323011",
+        "QUBIC": "205085618",
+        "QXMR": "649453"
+      },
+      "recipients": 334,
+      "payouts": 953
+    },
+    {
+      "epoch": 215,
+      "totals": {
+        "QDOGE": "7567041",
+        "QUBIC": "207636783"
+      },
+      "recipients": 348,
+      "payouts": 792
+    },
+    {
+      "epoch": 216,
+      "totals": {
+        "QDOGE": "6475722",
+        "QUBIC": "220617507"
+      },
+      "recipients": 334,
+      "payouts": 752
+    },
+    {
+      "epoch": 217,
+      "totals": {
+        "QDOGE": "6346032",
+        "QUBIC": "211999374"
+      },
+      "recipients": 341,
+      "payouts": 592
+    },
+    {
+      "epoch": 218,
+      "totals": {
+        "QDOGE": "8206458",
+        "QUBIC": "207089094"
+      },
+      "recipients": 343,
+      "payouts": 813
+    },
+    {
+      "epoch": 219,
+      "totals": {
+        "QDOGE": "9964073",
+        "QUBIC": "207457205"
+      },
+      "recipients": 347,
+      "payouts": 860
+    },
+    {
+      "epoch": 220,
+      "totals": {
+        "QDOGE": "8095672",
+        "QHEART": "32030",
+        "QUBIC": "226406206",
+        "QXMR": "129690"
+      },
+      "recipients": 340,
+      "payouts": 1145
+    },
+    {
+      "epoch": 221,
+      "totals": {
+        "QDOGE": "8108798",
+        "QUBIC": "207041037",
+        "QXMR": "64845"
+      },
+      "recipients": 354,
+      "payouts": 993
+    },
+    {
+      "epoch": 222,
+      "totals": {
+        "QDOGE": "8115361",
+        "QUBIC": "209115451",
+        "QXMR": "64845"
+      },
+      "recipients": 358,
+      "payouts": 994
+    },
+    {
+      "epoch": 223,
+      "totals": {
+        "BITE": "20125",
+        "QDOGE": "8105571",
+        "QUBIC": "238135719",
+        "QXMR": "64845"
+      },
+      "recipients": 377,
+      "payouts": 1187
+    },
+    {
+      "epoch": 224,
+      "totals": {
+        "BITE": "9114",
+        "QDOGE": "8121924",
+        "QUBIC": "207356519",
+        "QXMR": "64845"
+      },
+      "recipients": 377,
+      "payouts": 1188
+    },
+    {
+      "epoch": 225,
+      "totals": {
+        "BITE": "9114",
+        "QDOGE": "8121924",
+        "QUBIC": "229066149",
+        "QXMR": "259489"
+      },
+      "recipients": 370,
+      "payouts": 1186
+    },
+    {
+      "epoch": 226,
+      "totals": {
+        "BITE": "2551",
+        "QDOGE": "8121924",
+        "QUBIC": "221437924",
+        "QXMR": "129690"
+      },
+      "recipients": 375,
+      "payouts": 1184
+    },
+    {
+      "epoch": 227,
+      "totals": {
+        "BITE": "2551",
+        "QDOGE": "8115361",
+        "QHEART": "64845",
+        "QUBIC": "223243355",
+        "STATSY": "64845"
+      },
+      "recipients": 382,
+      "payouts": 1360
+    },
+    {
+      "epoch": 228,
+      "totals": {
+        "BITE": "4666",
+        "QDOGE": "8135050",
+        "QHEART": "129690",
+        "QUBIC": "220626684",
+        "STATSY": "32030"
+      },
+      "recipients": 373,
+      "payouts": 1365
+    },
+    {
+      "epoch": 229,
+      "totals": {
+        "BITE": "25467",
+        "QDOGE": "8141613",
+        "QHEART": "103438",
+        "QUBIC": "232888407",
+        "QXMR": "77971"
+      },
+      "recipients": 367,
+      "payouts": 1348
+    },
+    {
+      "epoch": 230,
+      "totals": {
+        "BITE": "20125",
+        "GARTH": "10008",
+        "QDOGE": "8115361",
+        "QHEART": "103438",
+        "QUBIC": "232240442"
+      },
+      "recipients": 372,
+      "payouts": 1353
+    },
+    {
+      "epoch": 231,
+      "totals": {
+        "BITE": "10008",
+        "GARTH": "5778",
+        "QDOGE": "8108798",
+        "QHEART": "77971",
+        "QUBIC": "265018447"
+      },
+      "recipients": 599,
+      "payouts": 1693
+    },
+    {
+      "epoch": 232,
+      "totals": {
+        "BITE": "10008",
+        "GARTH": "12341",
+        "QDOGE": "8115361",
+        "QHEART": "51719",
+        "QUBIC": "301644066"
+      },
+      "recipients": 613,
+      "payouts": 1716
+    },
+    {
+      "epoch": 233,
+      "totals": {
+        "BITE": "7675",
+        "GARTH": "12341",
+        "QDOGE": "8102235",
+        "QHEART": "51719",
+        "QUBIC": "320296987"
+      },
+      "recipients": 629,
+      "payouts": 1799
+    },
+    {
+      "epoch": 234,
+      "totals": {
+        "BITE": "10044",
+        "QDOGE": "8187502",
+        "QHEART": "77916",
+        "QUBIC": "433478812",
+        "QXMR": "103474"
+      },
+      "recipients": 631,
+      "payouts": 1821
+    },
+    {
+      "epoch": 235,
+      "totals": {
+        "BITE": "7702",
+        "QDOGE": "8102216",
+        "QHEART": "77916",
+        "QUBIC": "251057723",
+        "QXMR": "51682"
+      },
+      "recipients": 618,
+      "payouts": 1791
+    },
+    {
+      "epoch": 236,
+      "totals": {
+        "BITE": "10044",
+        "QDOGE": "8102216",
+        "QHEART": "103474",
+        "QUBIC": "256102309",
+        "QXMR": "50052022"
+      },
+      "recipients": 619,
+      "payouts": 1811
+    },
+    {
+      "epoch": 237,
+      "totals": {
+        "BITE": "12386",
+        "QDOGE": "8102216",
+        "QHEART": "103474",
+        "QUBIC": "239778368",
+        "QXMR": "51682"
+      },
+      "recipients": 624,
+      "payouts": 1821
+    },
+    {
+      "epoch": 238,
+      "totals": {
+        "BITE": "10008",
+        "QDOGE": "8108798",
+        "QHEART": "129690",
+        "QUBIC": "803461342",
+        "QXMR": "51719"
+      },
+      "recipients": 662,
+      "payouts": 1894
+    },
+    {
+      "epoch": 239,
+      "totals": {
+        "BITE": "7648",
+        "QDOGE": "8092172",
+        "QHEART": "103504",
+        "QUBIC": "387870514",
+        "QXMR": "12552848"
+      },
+      "recipients": 661,
+      "payouts": 1891
+    },
+    {
+      "epoch": 240,
+      "totals": {
+        "BITE": "10008",
+        "BORZ": "2333",
+        "QDOGE": "8092227",
+        "QHEART": "103438",
+        "QPX": "2333",
+        "QUBIC": "310599535",
+        "QXMR": "51719",
+        "SPIG": "2333"
+      },
+      "recipients": 664,
+      "payouts": 2402
+    },
+    {
+      "epoch": 241,
+      "totals": {
+        "BITE": "17728",
+        "BORZ": "7648",
+        "QDOGE": "8103468",
+        "QHEART": "181524",
+        "QPX": "7648",
+        "QUBIC": "318415436",
+        "QXMR": "129664",
+        "SPIG": "10080"
+      },
+      "recipients": 643,
+      "payouts": 2322
+    },
+    {
+      "epoch": 242,
+      "totals": {
+        "BITE": "10080",
+        "BORZ": "25484",
+        "QDOGE": "8092172",
+        "QHEART": "103504",
+        "QPX": "7648",
+        "QUBIC": "263958093",
+        "QXMR": "51752"
+      },
+      "recipients": 641,
+      "payouts": 2156
+    },
+    {
+      "epoch": 243,
+      "totals": {
+        "BITE": "10080",
+        "QDOGE": "8092172",
+        "QHEART": "77912",
+        "QPX": "7648",
+        "QUBIC": "238406259",
+        "QXMR": "25484",
+        "SPIG": "2324"
+      },
+      "recipients": 642,
+      "payouts": 2150
+    },
+    {
+      "epoch": 244,
+      "totals": {
+        "BITE": "7648",
+        "BORZ": "2324",
+        "HOLI": "2324",
+        "QDOGE": "8087956",
+        "QHEART": "77912",
+        "QPX": "4648",
+        "QTREAT": "15",
+        "QUBIC": "274162676",
+        "QXMR": "51752"
+      },
+      "recipients": 633,
+      "payouts": 2315
+    }
+  ],
+  "dataVersion": "db7c87dba24f01ce"
+}

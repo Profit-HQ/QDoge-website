@@ -41,7 +41,7 @@
     "GARTH": "1442184",
     "HOLI": "2324",
     "QCAP": "41",
-    "QDOGE": "357445982",
+    "QDOGE": "365522750",
     "QFOF": "355876",
     "QHEART": "7099925",
     "QMINE": "1402",
@@ -54,7 +54,7 @@
     "STATSY": "693226"
   },
   "recipients": 971,
-  "payouts": 64988,
+  "payouts": 65188,
   "streams": [
     {
       "id": "qtreat",
@@ -1570,12 +1570,12 @@
       "payoutAsset": "QDOGE",
       "supply": 200,
       "from": 201,
-      "to": 244,
+      "to": 245,
       "totals": {
-        "QDOGE": "355762400"
+        "QDOGE": "363839168"
       },
       "recipients": 117,
-      "payouts": 8774,
+      "payouts": 8974,
       "epochs": [
         {
           "epoch": 201,
@@ -1966,6 +1966,15 @@
         },
         {
           "epoch": 244,
+          "totals": {
+            "QDOGE": "8076768"
+          },
+          "recipients": 82,
+          "payouts": 200,
+          "rate": null
+        },
+        {
+          "epoch": 245,
           "totals": {
             "QDOGE": "8076768"
           },
@@ -7261,7 +7270,7 @@
       "epoch": 245,
       "totals": {
         "BITE": "10080",
-        "QDOGE": "12404",
+        "QDOGE": "8089172",
         "QHEART": "103504",
         "QPX": "7648",
         "QTREAT": "2",
@@ -7269,8 +7278,8 @@
         "QXMR": "51752"
       },
       "recipients": 635,
-      "payouts": 1776
+      "payouts": 1976
     }
   ],
-  "dataVersion": "7df430ee2db8af7c"
+  "dataVersion": "a40945cabd67840f"
 }
